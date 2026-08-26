@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Spin Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="intro">
+      <p class="eyebrow">English Spin Challenge</p>
+      <h1>Putar roda, pilih peserta, mulai belajar.</h1>
+      <p class="subtitle">Undi peserta secara menyenangkan lalu berikan tantangan bahasa Inggris secara acak.</p>
+    </section>
+
+    <section class="workspace" aria-label="Aplikasi spin wheel">
+      <div class="wheel-panel panel">
+        <div class="panel-heading">
+          <div>
+            <p class="section-label">Pemilihan peserta</p>
+            <h2>Spin the wheel</h2>
+          </div>
+          <span class="count-badge"><span id="participantCount">0</span> peserta</span>
+        </div>
+
+        <div class="wheel-wrap">
+          <div class="pointer" aria-hidden="true"></div>
+          <div id="wheel" class="wheel" aria-label="Roda peserta"></div>
+          <div class="wheel-center"><span>SPIN</span></div>
+        </div>
+        <button id="spinButton" class="button button-primary button-large" type="button">Putar Roda</button>
+        <p id="wheelMessage" class="status-message" aria-live="polite">Tambahkan peserta untuk memulai.</p>
+      </div>
+
+      <aside class="side-panel">
+        <section class="panel participant-panel">
+          <div class="panel-heading compact">
+            <div>
+              <p class="section-label">Daftar nama</p>
+              <h2>Peserta</h2>
+            </div>
+            <button id="resetParticipantsButton" class="button button-quiet" type="button">Reset</button>
+          </div>
+          <form id="participantForm" class="add-form">
+            <label class="sr-only" for="participantInput">Nama peserta</label>
+            <textarea id="participantInput" rows="3" maxlength="1000" placeholder="Tulis atau paste nama peserta&#10;Satu nama per baris" autocomplete="off"></textarea>
+            <button class="button button-secondary" type="submit">Tambah</button>
+          </form>
+          <p id="participantMessage" class="form-message" aria-live="polite"></p>
+          <ul id="participantList" class="participant-list"></ul>
+        </section>
+
+        <section class="panel question-panel">
+          <div class="panel-heading compact">
+            <div>
+              <p class="section-label">Tantangan hari ini</p>
+              <h2>Pertanyaan acak</h2>
+            </div>
+            <span class="question-count"><span id="questionCount">0</span> tersisa</span>
+          </div>
+          <div id="questionBox" class="question-box">
+            <span class="question-icon">?</span>
+            <p id="questionText">Pilih peserta terlebih dahulu, lalu acak sebuah pertanyaan.</p>
+          </div>
+          <button id="questionButton" class="button button-accent" type="button" disabled>Acak Pertanyaan</button>
+          <button id="resetQuestionsButton" class="text-button" type="button">Mulai ulang pertanyaan</button>
+        </section>
+      </aside>
+    </section>
+    <footer>Data tersimpan otomatis di browser ini.</footer>
+  </main>
+
+  <div id="winnerModal" class="modal-backdrop" hidden>
+    <section class="winner-modal" role="dialog" aria-modal="true" aria-labelledby="winnerTitle">
+      <button id="closeWinnerButton" class="modal-close" type="button" aria-label="Tutup pop-up">&times;</button>
+      <p class="section-label">Hasil undian</p>
+      <h2 id="winnerTitle">Peserta terpilih</h2>
+      <p id="winnerName" class="winner-name"></p>
+      <p class="modal-copy">Apakah nama ini sudah selesai dan ingin dikeluarkan dari daftar peserta?</p>
+      <div class="modal-actions">
+        <button id="deleteWinnerButton" class="button button-danger" type="button">Hapus Peserta</button>
+        <button id="closeWinnerButtonSecondary" class="button button-quiet" type="button">Tutup</button>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
