@@ -33,15 +33,7 @@ const focusAreas = [
 function AboutVisual() {
   return (
     <div className="about-visual" aria-hidden="true">
-      <div className="about-visual__frame">
-        <span className="about-visual__line about-visual__line--one" />
-        <span className="about-visual__line about-visual__line--two" />
-        <span className="about-visual__line about-visual__line--three" />
-        <span className="about-visual__point about-visual__point--one" />
-        <span className="about-visual__point about-visual__point--two" />
-        <span className="about-visual__point about-visual__point--three" />
-      </div>
-      <span className="about-visual__label">Mencari pola · Membentuk solusi</span>
+      <span className="about-visual__label">Teknologi · Riset · Produk</span>
     </div>
   );
 }

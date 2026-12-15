@@ -8,22 +8,6 @@ import {
 import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
 
-function OrbitGraphic({ variant = 'dark' }: { variant?: 'dark' | 'light' }) {
-  const light = variant === 'light';
-
-  return (
-    <div className={`orbit-graphic ${light ? 'orbit-graphic--light' : ''}`} aria-hidden="true">
-      <span className="orbit orbit--one" />
-      <span className="orbit orbit--two" />
-      <span className="orbit orbit--three" />
-      <span className="orbit-dot orbit-dot--one" />
-      <span className="orbit-dot orbit-dot--two" />
-      <span className="orbit-dot orbit-dot--three" />
-      <span className="orbit-cross">+</span>
-    </div>
-  );
-}
-
 function ProjectCard({
   number,
   title,
@@ -38,9 +22,8 @@ function ProjectCard({
   return (
     <article className="project-card">
       <div className={`project-card__visual project-card__visual--${variant}`}>
-        <span className="project-card__tag">Visual pengganti / {number}</span>
-        <OrbitGraphic variant={variant} />
-        <span className="project-card__caption">Bahan dokumentasi proyek</span>
+        <span className="project-card__tag">Dokumentasi / {number}</span>
+        <span className="project-card__caption">Proses dan hasil</span>
       </div>
       <div className="project-card__content">
         <p className="project-card__number">{number} / Belum terverifikasi</p>
@@ -86,12 +69,11 @@ export default function Home() {
 
           <Reveal delay={0.15} className="hero-art">
             <div className="hero-art__meta">
-              <span>Gambar 01</span>
-              <span>Ideasi bidang</span>
-            </div>
-            <OrbitGraphic />
-            <div className="hero-art__footer">
+              <span>Portfolio 01</span>
               <span>Teknologi · Riset · Produk</span>
+            </div>
+            <div className="hero-art__footer">
+              <span>Budi Sugiarto</span>
               <ArrowDownRight size={24} />
             </div>
           </Reveal>
@@ -176,10 +158,8 @@ export default function Home() {
           </Link>
         </div>
         <div className="home-contact__visual" aria-hidden="true">
-          <span className="contact-ring contact-ring--one" />
-          <span className="contact-ring contact-ring--two" />
-          <span className="contact-ring contact-ring--three" />
-          <ArrowRight size={42} />
+          <span>Diskusi · Kolaborasi · Karya</span>
+          <ArrowRight size={36} />
         </div>
       </section>
     </main>
