@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: 'Budi Sugiarto | Professional & Acade
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="id">
+    <html lang="id" data-scroll-behavior="smooth">
       <body>
         <header className="site-header">
           <div className="shell site-header__inner">

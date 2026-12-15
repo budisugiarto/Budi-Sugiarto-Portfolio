@@ -7,9 +7,9 @@
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/szJmwbsJ8OidujaWNgNxg/_buildManifest.js",
-    "static/szJmwbsJ8OidujaWNgNxg/_ssgManifest.js",
-    "static/szJmwbsJ8OidujaWNgNxg/_clientMiddlewareManifest.js"
+    "static/gJMyqkPsirshFoPU5SWll/_buildManifest.js",
+    "static/gJMyqkPsirshFoPU5SWll/_ssgManifest.js",
+    "static/gJMyqkPsirshFoPU5SWll/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/3b2e2hlmp0878.js",
@@ -54,6 +54,83 @@
       ]
     },
     "/about/page": {
+      "otherChunks": [
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/academia/page": {
+      "otherChunks": [
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/achievement/page": {
+      "otherChunks": [
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/contact/page": {
+      "otherChunks": [
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/experience/page": {
+      "otherChunks": [
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/insight/page": {
+      "otherChunks": [
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/projects/page": {
+      "otherChunks": [
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/projects/[slug]/page": {
       "otherChunks": [
         "static/chunks/3b2e2hlmp0878.js",
         "static/chunks/2mq-pu4_mzyzw.js",

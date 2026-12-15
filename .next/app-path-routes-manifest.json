@@ -2,5 +2,12 @@
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
   "/about/page": "/about",
-  "/page": "/"
+  "/academia/page": "/academia",
+  "/achievement/page": "/achievement",
+  "/contact/page": "/contact",
+  "/experience/page": "/experience",
+  "/insight/page": "/insight",
+  "/page": "/",
+  "/projects/[slug]/page": "/projects/[slug]",
+  "/projects/page": "/projects"
 }

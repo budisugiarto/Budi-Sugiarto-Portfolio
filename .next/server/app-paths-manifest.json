@@ -2,5 +2,12 @@
   "/_global-error/page": "app/_global-error/page.js",
   "/_not-found/page": "app/_not-found/page.js",
   "/about/page": "app/about/page.js",
-  "/page": "app/page.js"
+  "/academia/page": "app/academia/page.js",
+  "/achievement/page": "app/achievement/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/experience/page": "app/experience/page.js",
+  "/insight/page": "app/insight/page.js",
+  "/page": "app/page.js",
+  "/projects/[slug]/page": "app/projects/[slug]/page.js",
+  "/projects/page": "app/projects/page.js"
 }
