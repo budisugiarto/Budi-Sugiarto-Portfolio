@@ -1,8 +1,6 @@
 {
-  "/projects/page": "app/projects/page.js",
-  "/page": "app/page.js",
-  "/experience/page": "app/experience/page.js",
-  "/insight/page": "app/insight/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
   "/about/page": "app/about/page.js",
-  "/academia/page": "app/academia/page.js"
+  "/page": "app/page.js"
 }

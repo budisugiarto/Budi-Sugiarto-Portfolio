@@ -6,6 +6,8 @@ html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; }
 h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
 a { color: inherit; text-decoration: none; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease var(--reveal-delay, 0s), transform .7s ease var(--reveal-delay, 0s); }
+.reveal--visible { opacity: 1; transform: translateY(0); }
 .shell { margin: 0 auto; max-width: 1320px; padding: 0 28px; }
 .eyebrow { color: #738078; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .grid-lines { background-image: linear-gradient(to right, rgba(23,34,31,.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(23,34,31,.06) 1px, transparent 1px); background-size: 70px 70px; }
@@ -200,4 +202,10 @@ a { color: inherit; text-decoration: none; }
   .focus-list__icon { width: 50px; height: 50px; }
   .interest-grid { grid-template-columns: 1fr; }
   .interest-card { min-height: 280px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .button, .focus-list__item, .interest-card { transition: none; }
 }
