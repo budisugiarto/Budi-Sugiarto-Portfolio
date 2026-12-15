@@ -1,18 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowUpRight, Menu } from 'lucide-react';
+import { SiteNav } from '@/components/site-nav';
+import { navigation } from '@/data/navigation';
 import './globals.css';
 
 export const metadata: Metadata = { title: 'Budi Sugiarto | Professional & Academic Portfolio', description: 'Professional and academic portfolio of Budi Sugiarto.' };
-const links = [
-  ['Tentang', '/about'],
-  ['Pengalaman', '/experience'],
-  ['Proyek', '/projects'],
-  ['Akademik', '/academia'],
-  ['Wawasan', '/insight'],
-  ['Pencapaian', '/achievement'],
-  ['Kontak', '/contact'],
-];
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
@@ -21,11 +14,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <header className="site-header">
           <div className="shell site-header__inner">
             <Link href="/" className="brand">Budi Sugiarto</Link>
-            <nav className="site-nav" aria-label="Navigasi utama">
-              {links.map(([label, href]) => (
-                <Link key={href} href={href}>{label}</Link>
-              ))}
-            </nav>
+            <SiteNav className="site-nav" />
             <div className="site-header__actions">
               <Link href="/contact" aria-label="Hubungi Budi" className="icon-link">
                 <ArrowUpRight size={17} />
@@ -35,7 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                   <Menu size={19} />
                 </summary>
                 <nav aria-label="Navigasi seluler">
-                  {links.map(([label, href]) => (
+                  {navigation.map(([label, href]) => (
                     <Link key={href} href={href}>{label}</Link>
                   ))}
                 </nav>
@@ -51,7 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <p>Teknologi · Riset · Produk</p>
             </div>
             <nav aria-label="Navigasi footer">
-              {links.map(([label, href]) => (
+              {navigation.map(([label, href]) => (
                 <Link key={href} href={href}>{label}</Link>
               ))}
             </nav>
