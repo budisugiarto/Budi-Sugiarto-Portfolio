@@ -56,7 +56,7 @@ export default async function ProjectDetail({ params }: ProjectPageProps) {
             </div>
           </Reveal>
           <Reveal delay={0.15} className="project-detail-hero__visual">
-            <span>Visual utama proyek</span>
+            <span>{project.category}</span>
           </Reveal>
         </div>
       </section>

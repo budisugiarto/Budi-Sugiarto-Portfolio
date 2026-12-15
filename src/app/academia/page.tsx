@@ -15,8 +15,11 @@ export default function Academia() {
         <SectionLabel number="01">Pendidikan</SectionLabel>
         <h2>Riwayat pendidikan</h2>
         <Reveal className="education-row">
-          <span>[Periode]</span>
-          <div><h3>[Program studi] · [Nama institusi]</h3><p>[Gelar atau keterangannya]</p></div>
+          <span>Pendidikan</span>
+          <div>
+            <h3>Data pendidikan belum ditambahkan.</h3>
+            <p>Informasi ini akan diperbarui setelah data resmi dikonfirmasi.</p>
+          </div>
         </Reveal>
       </section>
       <section className="shell page-section">

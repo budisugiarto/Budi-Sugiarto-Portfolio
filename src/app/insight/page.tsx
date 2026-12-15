@@ -1,9 +1,6 @@
-import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
 import { PageHero } from '@/components/page-hero';
 import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
-import { insights } from '@/data/portfolio';
 
 export default function Insight() {
   return (
@@ -17,15 +14,13 @@ export default function Insight() {
       <section className="shell page-section">
         <SectionLabel number="01">Arsip</SectionLabel>
         <h2>Daftar tulisan</h2>
-        <div className="article-list">
-          {insights.map((article, index) => (
-            <Reveal className="article-row" delay={index * 0.08} key={article.title}>
-              <span>{article.date}</span>
-              <div><h3>{article.title}</h3><p>{article.summary}</p></div>
-              <Link href="/contact" aria-label={`Tanyakan tentang ${article.title}`}><ArrowUpRight size={20} /></Link>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal className="article-row">
+          <span>Wawasan</span>
+          <div>
+            <h3>Belum ada artikel yang dipublikasikan.</h3>
+            <p>Catatan dan tulisan akan ditambahkan setelah tersedia.</p>
+          </div>
+        </Reveal>
       </section>
     </main>
   );

@@ -15,7 +15,7 @@ export default function Projects() {
         description="Ruang untuk melihat pekerjaan melalui konteks, proses, dan hasilnya."
         visual={
           <div className="page-hero__image page-hero__image--projects">
-            <span>Visual proses proyek</span>
+            <span>Portofolio proyek</span>
           </div>
         }
       >
@@ -39,7 +39,6 @@ export default function Projects() {
           {projects.map((project, index) => (
             <Reveal className="project-card" delay={index * 0.1} key={project.slug}>
               <div className={`project-card__visual project-card__visual--${index % 2 ? 'light' : 'dark'}`}>
-                <span className="project-card__tag">Visual proyek / {project.number}</span>
                 <span className="project-card__caption">{project.category}</span>
               </div>
               <div className="project-card__content">

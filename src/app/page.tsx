@@ -7,34 +7,32 @@ import {
 } from 'lucide-react';
 import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
+import { experiences, projects } from '@/data/portfolio';
 
 function ProjectCard({
   number,
   title,
   summary,
+  slug,
   variant,
 }: {
   number: string;
   title: string;
   summary: string;
+  slug: string;
   variant: 'dark' | 'light';
 }) {
   return (
     <article className="project-card">
       <div className={`project-card__visual project-card__visual--${variant}`}>
-        <span className="project-card__tag">Dokumentasi / {number}</span>
-        <span className="project-card__caption">Proses dan hasil</span>
       </div>
       <div className="project-card__content">
-        <p className="project-card__number">{number} / Belum terverifikasi</p>
+        <p className="project-card__number">{number}</p>
         <h3>{title}</h3>
         <p className="project-card__summary">{summary}</p>
         <div className="project-card__actions">
-          <Link href="/projects" className="button button--primary">
+          <Link href={`/projects/${slug}`} className="button button--primary">
             Lihat detail <ArrowUpRight size={15} />
-          </Link>
-          <Link href="/projects" className="button button--outline">
-            Studi kasus
           </Link>
         </div>
       </div>
@@ -48,7 +46,7 @@ export default function Home() {
       <section className="home-hero grid-lines">
         <div className="shell home-hero__grid">
           <Reveal className="home-hero__copy">
-            <p className="eyebrow">00 / Portfolio pribadi</p>
+            <p className="eyebrow">Portfolio</p>
             <h1>
               Budi
               <br />
@@ -69,8 +67,8 @@ export default function Home() {
 
           <Reveal delay={0.15} className="hero-art">
             <div className="hero-art__meta">
-              <span>Portfolio 01</span>
-              <span>Teknologi · Riset · Produk</span>
+              <span>Teknologi</span>
+              <span>Riset dan produk</span>
             </div>
             <div className="hero-art__footer">
               <span>Budi Sugiarto</span>
@@ -108,15 +106,17 @@ export default function Home() {
         </div>
         <div className="project-grid">
           <ProjectCard
-            number="01"
-            title="[Judul proyek]"
-            summary="[Ringkasan proyek]"
+            number={projects[0].number}
+            title={projects[0].title}
+            summary={projects[0].summary}
+            slug={projects[0].slug}
             variant="dark"
           />
           <ProjectCard
-            number="02"
-            title="[Judul proyek]"
-            summary="[Ringkasan proyek]"
+            number={projects[1].number}
+            title={projects[1].title}
+            summary={projects[1].summary}
+            slug={projects[1].slug}
             variant="light"
           />
         </div>
@@ -138,10 +138,10 @@ export default function Home() {
           </Link>
         </div>
         <Link href="/experience" className="experience-preview">
-          <span className="experience-preview__period">[Periode]</span>
+          <span className="experience-preview__period">{experiences[0].period}</span>
           <span>
-            <strong>[Jabatan] · [Nama organisasi]</strong>
-            <small>[Tanggung jawab dan kontribusi]</small>
+            <strong>{experiences[0].role} · {experiences[0].organization}</strong>
+            <small>{experiences[0].summary}</small>
           </span>
           <span className="experience-preview__arrow">
             <ChevronRight size={20} />

@@ -13,19 +13,19 @@ const focusAreas = [
   {
     number: '01',
     title: 'Teknologi',
-    description: '[Bidang teknologi yang ditekuni]',
+    description: 'Eksplorasi teknologi untuk menyelesaikan kebutuhan nyata.',
     icon: Cpu,
   },
   {
     number: '02',
     title: 'Riset',
-    description: '[Metode atau fokus riset]',
+    description: 'Riset pengguna dan analisis bukti untuk keputusan yang lebih jelas.',
     icon: FlaskConical,
   },
   {
     number: '03',
     title: 'Produk',
-    description: '[Bidang produk yang diminati]',
+    description: 'Perancangan produk dari masalah hingga hasil yang dapat diuji.',
     icon: Layers3,
   },
 ];
@@ -33,7 +33,7 @@ const focusAreas = [
 function AboutVisual() {
   return (
     <div className="about-visual" aria-hidden="true">
-      <span className="about-visual__label">Teknologi · Riset · Produk</span>
+      <span className="about-visual__label">Teknologi, riset, dan produk</span>
     </div>
   );
 }
@@ -99,10 +99,10 @@ export default function About() {
         <div className="about-principles__grid">
           <h2>Prinsip kerja</h2>
           <div className="about-principles__copy">
-            <p>[Prinsip kerja]</p>
+            <p>Memulai dari masalah, bukan dari asumsi.</p>
             <p>
-              [Penjelasan singkat prinsip, cara berpikir, atau pendekatan yang
-              digunakan dalam pekerjaan.]
+              Setiap keputusan dibangun melalui riset, pengujian, dan dokumentasi
+              yang dapat ditinjau kembali.
             </p>
           </div>
         </div>
