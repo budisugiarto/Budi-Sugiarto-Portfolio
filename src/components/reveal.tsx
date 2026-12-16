@@ -25,6 +25,12 @@ export function Reveal({
       return;
     }
 
+    const rect = element.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      setIsVisible(true);
+      return;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -32,7 +38,7 @@ export function Reveal({
           observer.unobserve(element);
         }
       },
-      { rootMargin: '0px 0px -10% 0px', threshold: 0.12 },
+      { rootMargin: '0px 0px 0px 0px', threshold: 0.05 },
     );
 
     observer.observe(element);

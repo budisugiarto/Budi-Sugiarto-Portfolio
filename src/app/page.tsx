@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { HomeHero } from '@/components/home-hero';
 import { HomeAbout } from '@/components/home-about';
+import { ProjectSchematicVisual } from '@/components/project-schematic-visual';
 import { SectionLabel } from '@/components/section-label';
 import { projects } from '@/data/portfolio';
 
@@ -18,7 +19,8 @@ function ProjectCard({
   return (
     <article className="project-card">
       <div className={`project-card__visual project-card__visual--${variant}`}>
-        <span className="project-card__tag">{project.category} / {project.format}</span>
+        <ProjectSchematicVisual variant={variant} />
+        <span className="project-card__tag">{project.category} · {project.format}</span>
       </div>
       <div className="project-card__content">
         <p className="project-card__number">{project.number} / {project.role}</p>

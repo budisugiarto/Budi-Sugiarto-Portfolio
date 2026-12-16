@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowUpRight, Menu } from 'lucide-react';
@@ -10,7 +10,12 @@ import { navigation } from '@/data/navigation';
 export function SiteHeader() {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
+  const mobileMenuRef = useRef<HTMLDetailsElement>(null);
   const isHome = pathname === '/';
+
+  useEffect(() => {
+    mobileMenuRef.current?.removeAttribute('open');
+  }, [pathname]);
 
   useEffect(() => {
     const updateHeader = () => {
@@ -40,13 +45,19 @@ export function SiteHeader() {
           <Link href="/contact" aria-label="Hubungi Budi" className="icon-link">
             <ArrowUpRight size={17} />
           </Link>
-          <details className="mobile-menu">
+          <details ref={mobileMenuRef} className="mobile-menu">
             <summary aria-label="Buka menu">
               <Menu size={19} />
             </summary>
             <nav aria-label="Navigasi seluler">
               {navigation.map(([label, href]) => (
-                <Link key={href} href={href}>{label}</Link>
+                <Link
+                  key={href}
+                  href={href}
+                  onClick={() => mobileMenuRef.current?.removeAttribute('open')}
+                >
+                  {label}
+                </Link>
               ))}
             </nav>
           </details>
