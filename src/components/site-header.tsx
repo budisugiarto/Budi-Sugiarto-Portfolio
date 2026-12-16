@@ -13,12 +13,21 @@ export function SiteHeader() {
   const isHome = pathname === '/';
 
   useEffect(() => {
-    const updateHeader = () => setIsScrolled(window.scrollY > 24);
+    const updateHeader = () => {
+      const homeHero = isHome
+        ? document.querySelector<HTMLElement>('.home-hero')
+        : null;
+      const headerHeight = document.querySelector<HTMLElement>('.site-header')?.offsetHeight ?? 0;
+      const hasLeftHomeHero =
+        !homeHero || homeHero.getBoundingClientRect().bottom <= headerHeight;
+
+      setIsScrolled(window.scrollY > 24 && (!isHome || hasLeftHomeHero));
+    };
 
     updateHeader();
     window.addEventListener('scroll', updateHeader, { passive: true });
     return () => window.removeEventListener('scroll', updateHeader);
-  }, []);
+  }, [isHome]);
 
   return (
     <header

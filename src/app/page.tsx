@@ -5,6 +5,7 @@ import {
   ChevronRight,
 } from 'lucide-react';
 import { HomeHero } from '@/components/home-hero';
+import { HomeAbout } from '@/components/home-about';
 import { SectionLabel } from '@/components/section-label';
 import { experiences, projects } from '@/data/portfolio';
 
@@ -43,22 +44,7 @@ export default function Home() {
   return (
     <main>
       <HomeHero />
-
-      <section className="shell home-section home-about">
-        <SectionLabel number="01">Profil</SectionLabel>
-        <div className="home-about__content">
-          <h2>Tentang saya</h2>
-          <div>
-            <p>
-              Saya Budi Sugiarto, profesional yang mempersatukan tiga bidang kerja:
-              teknologi, riset, dan produk.
-            </p>
-            <Link href="/about" className="text-link">
-              Selengkapnya tentang saya <ArrowUpRight size={16} />
-            </Link>
-          </div>
-        </div>
-      </section>
+      <HomeAbout />
 
       <section className="shell home-section home-projects">
         <div className="section-heading">
