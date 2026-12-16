@@ -1,14 +1,3 @@
-export function SectionLabel({
-  children,
-  number,
-}: {
-  children: React.ReactNode;
-  number?: string;
-}) {
-  return (
-    <p className="section-label">
-      {number ? `${number} / ` : ''}
-      {children}
-    </p>
-  );
+export function SectionLabel({ children }: { children: React.ReactNode }) {
+  return <p className="section-label">{children}</p>;
 }

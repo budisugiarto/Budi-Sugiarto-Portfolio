@@ -22,7 +22,7 @@ export function HomeContact() {
   return (
     <section className="shell home-section home-contact" aria-labelledby="home-contact-heading">
       <div className="home-contact__content">
-        <SectionLabel number="03">Kontak</SectionLabel>
+        <SectionLabel>Kontak</SectionLabel>
         <h2 id="home-contact-heading">Mari berbincang.</h2>
         <p className="home-contact__desc">
           Terbuka untuk diskusi akademik, kolaborasi riset komunikasi merek &amp; blockchain, maupun pengembangan produk digital.

@@ -8,14 +8,13 @@ export default function Contact() {
   return (
     <main>
       <PageHero
-        number="07"
         label="Kontak"
         title="Mari berbincang."
         description="Untuk percakapan seputar Corporate & Brand Communication, Blockchain, riset, dan transformasi produk digital."
       />
       <section className="shell page-section contact-section">
         <Reveal>
-          <SectionLabel number="01">Kontak langsung</SectionLabel>
+          <SectionLabel>Kontak langsung</SectionLabel>
           <h2>Hubungi saya</h2>
           <p>
             Terbuka untuk diskusi akademik, kolaborasi riset, maupun proyek transformasi komunikasi

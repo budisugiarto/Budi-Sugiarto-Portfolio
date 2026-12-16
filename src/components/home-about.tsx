@@ -1,45 +1,51 @@
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Blocks, Compass, Layers3 } from 'lucide-react';
 import { SectionLabel } from '@/components/section-label';
 import { profileIdentity } from '@/data/portfolio';
 
 const approachSteps = [
   {
-    number: '01',
+    id: 'komunikasi',
     theme: 'sage',
     title: 'Pahami masalah',
     field: 'Komunikasi & Riset',
+    tag: 'Korporat · Merek',
     description:
       'Menggali perspektif pemangku kepentingan, narasi merek, dan bukti empiris sebelum strategi maupun solusi dibentuk.',
     href: '/academia',
     linkLabel: 'Lihat latar akademik',
+    icon: Compass,
   },
   {
-    number: '02',
+    id: 'blockchain',
     theme: 'forest',
     title: 'Jelajahi kemungkinan',
     field: 'Blockchain & Teknologi',
+    tag: 'Tata Kelola · Web3',
     description:
       'Menilai kelayakan arsitektur terdesentralisasi, tata kelola, serta implikasi komunikasi teknologi dalam konteks nyata.',
     href: '/projects/riset-teknologi',
     linkLabel: 'Lihat kajian teknologi',
+    icon: Blocks,
   },
   {
-    number: '03',
+    id: 'produk',
     theme: 'lime',
     title: 'Wujudkan solusi',
     field: 'Produk Digital',
+    tag: 'Digital · Produk',
     description:
       'Menerjemahkan temuan riset menjadi pengalaman digital dan prototipe yang jelas, terpercaya, dan dapat diuji.',
     href: '/projects/produk-digital',
     linkLabel: 'Lihat studi kasus produk',
+    icon: Layers3,
   },
 ];
 
 export function HomeAbout() {
   return (
     <section className="shell home-section home-about" aria-labelledby="home-about-heading">
-      <SectionLabel number="01">Profil &amp; Pendekatan</SectionLabel>
+      <SectionLabel>Profil &amp; Pendekatan</SectionLabel>
 
       <div className="home-about__intro">
         <h2 id="home-about-heading">Memulai dari masalah, bukan asumsi.</h2>
@@ -67,25 +73,23 @@ export function HomeAbout() {
       </dl>
 
       <div className="home-about__stack">
-        {approachSteps.map((step) => (
+        {approachSteps.map(({ icon: Icon, ...step }) => (
           <article
-            key={step.number}
+            key={step.id}
             className={`home-about__card home-about__card--${step.theme}`}
-            aria-labelledby={`home-about-card-${step.number}`}
+            aria-labelledby={`home-about-card-${step.id}`}
           >
             <div className="home-about__card-copy">
-              <p className="home-about__card-label">
-                {step.number} <span>/</span> {step.field}
-              </p>
-              <h3 id={`home-about-card-${step.number}`}>{step.title}</h3>
+              <p className="home-about__card-label">{step.field}</p>
+              <h3 id={`home-about-card-${step.id}`}>{step.title}</h3>
               <p className="home-about__card-description">{step.description}</p>
               <Link href={step.href} className="button home-about__card-cta">
                 {step.linkLabel} <ArrowUpRight size={16} />
               </Link>
             </div>
             <div className="home-about__card-graphic" aria-hidden="true">
-              <span className="home-about__card-graphic-number">{step.number}</span>
-              <span className="home-about__card-graphic-field">{step.field}</span>
+              <Icon className="home-about__card-graphic-icon" size={76} strokeWidth={1.15} />
+              <span className="home-about__card-graphic-field">{step.tag}</span>
             </div>
           </article>
         ))}

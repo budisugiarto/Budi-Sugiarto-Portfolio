@@ -43,7 +43,7 @@ export default async function ProjectDetail({ params }: ProjectPageProps) {
         <div className="shell project-detail-hero__grid">
           <Reveal>
             <Link href="/projects" className="back-link"><ArrowLeft size={16} /> Kembali ke proyek</Link>
-            <SectionLabel number={project.number}>Detail proyek</SectionLabel>
+            <SectionLabel>Detail proyek</SectionLabel>
             <h1>{project.title}</h1>
             <p>{project.summary}</p>
             <div className="button-row">
@@ -67,7 +67,7 @@ export default async function ProjectDetail({ params }: ProjectPageProps) {
           <span><small>Format</small><strong>{project.format}</strong></span>
           <span><small>Status</small><strong>{project.status}</strong></span>
         </div>
-        <SectionLabel number="01">Studi kasus</SectionLabel>
+        <SectionLabel>Studi kasus</SectionLabel>
         <h2>Anatomi proyek</h2>
         <div className="detail-grid">
           {details.map(({ title, description, icon: Icon }, index) => (

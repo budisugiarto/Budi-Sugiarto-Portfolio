@@ -3,7 +3,6 @@ import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
 
 type PageHeroProps = {
-  number: string;
   label: string;
   title: string;
   description: string;
@@ -12,7 +11,6 @@ type PageHeroProps = {
 };
 
 export function PageHero({
-  number,
   label,
   title,
   description,
@@ -23,7 +21,7 @@ export function PageHero({
     <section className="page-hero grid-lines">
       <div className="shell page-hero__grid">
         <Reveal className="page-hero__copy">
-          <SectionLabel number={number}>{label}</SectionLabel>
+          <SectionLabel>{label}</SectionLabel>
           <h1>{title}</h1>
           <p>{description}</p>
           {children ? <div className="button-row">{children}</div> : null}

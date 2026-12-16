@@ -11,7 +11,8 @@ import { SectionLabel } from '@/components/section-label';
 
 const focusAreas = [
   {
-    number: '01',
+    tag: 'Komunikasi',
+    category: 'Pengalaman Korporat',
     title: 'Corporate & Brand Communication',
     description:
       '8+ tahun mengelola komunikasi korporat, identitas merek, CSR, RUPS, serta Annual & Sustainability Report di ekosistem United Tractors / Astra.',
@@ -19,7 +20,8 @@ const focusAreas = [
     href: '/experience',
   },
   {
-    number: '02',
+    tag: 'Teknologi',
+    category: 'Studi & Riset',
     title: 'Blockchain & Emerging Tech',
     description:
       'M.Sc. Blockchain di Nanyang Technological University (NTU ’27) serta fondasi B.ASc. Computer Software Engineering dari UGM — termasuk AI dan Virtual Reality.',
@@ -27,7 +29,8 @@ const focusAreas = [
     href: '/academia',
   },
   {
-    number: '03',
+    tag: 'Produk',
+    category: 'Eksekusi Digital',
     title: 'Digital Product & Transformation',
     description:
       'Memimpin peremajaan website korporat, Executive Dashboard Direksi, hingga pengalaman virtual interaktif dari ideasi sampai rilis.',
@@ -52,7 +55,7 @@ export default function About() {
       <section className="about-hero grid-lines">
         <div className="shell about-hero__grid">
           <Reveal className="about-hero__copy">
-            <SectionLabel number="01">Tentang</SectionLabel>
+            <SectionLabel>Tentang</SectionLabel>
             <h1>Tentang saya.</h1>
             <p>
               Saya Budi Sugiarto — profesional bisnis dan komunikasi dengan 8+ tahun pengalaman,
@@ -74,7 +77,7 @@ export default function About() {
       </section>
 
       <section className="shell about-section about-profile">
-        <SectionLabel number="01">Profil</SectionLabel>
+        <SectionLabel>Profil</SectionLabel>
         <div className="about-profile__grid">
           <h2>Menjembatani komunikasi &amp; teknologi</h2>
           <div>
@@ -84,13 +87,13 @@ export default function About() {
               yang terukur dampaknya.
             </p>
             <div className="focus-list">
-              {focusAreas.map(({ number, title, description, icon: Icon, href }) => (
+              {focusAreas.map(({ category, title, description, icon: Icon, href }) => (
                 <Link href={href} className="focus-list__item" key={title}>
                   <span className="focus-list__icon">
                     <Icon size={22} strokeWidth={1.7} />
                   </span>
                   <span>
-                    <small>{number} / Bidang</small>
+                    <small>{category}</small>
                     <strong>{title}</strong>
                     <em>{description}</em>
                   </span>
@@ -103,7 +106,7 @@ export default function About() {
       </section>
 
       <section className="shell about-section about-principles">
-        <SectionLabel number="02">Cara kerja</SectionLabel>
+        <SectionLabel>Cara kerja</SectionLabel>
         <div className="about-principles__grid">
           <h2>Prinsip kerja</h2>
           <div className="about-principles__copy">
@@ -118,7 +121,7 @@ export default function About() {
       </section>
 
       <section className="shell about-section about-interests">
-        <SectionLabel number="03">Keahlian &amp; Minat</SectionLabel>
+        <SectionLabel>Keahlian &amp; Minat</SectionLabel>
         <div className="about-interests__heading">
           <h2>Fokus saat ini</h2>
           <p>
@@ -127,9 +130,9 @@ export default function About() {
           </p>
         </div>
         <div className="interest-grid">
-          {focusAreas.map(({ number, title, description, icon: Icon, href }) => (
+          {focusAreas.map(({ tag, title, description, icon: Icon, href }) => (
             <Link href={href} className="interest-card" key={title}>
-              <span className="interest-card__number">{number}</span>
+              <span className="interest-card__number">{tag}</span>
               <Icon size={30} strokeWidth={1.5} />
               <div>
                 <h3>{title}</h3>

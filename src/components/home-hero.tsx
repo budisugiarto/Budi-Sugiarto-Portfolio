@@ -12,7 +12,6 @@ type PillarId = 'komunikasi' | 'blockchain' | 'produk';
 
 type PillarItem = {
   id: PillarId;
-  number: string;
   label: string;
   headline: string;
   caption: string;
@@ -24,7 +23,6 @@ type PillarItem = {
 const pillars: PillarItem[] = [
   {
     id: 'komunikasi',
-    number: '01',
     label: 'Komunikasi',
     headline: 'Corporate & Brand Communication',
     caption: 'Riset narasi korporat, reputasi merek, dan pemetaan kepercayaan pemangku kepentingan.',
@@ -34,7 +32,6 @@ const pillars: PillarItem[] = [
   },
   {
     id: 'blockchain',
-    number: '02',
     label: 'Blockchain',
     headline: 'Ekosistem & adopsi teknologi',
     caption: 'Membandingkan mekanisme kepercayaan digital, tata kelola, dan komunikasi Web3.',
@@ -44,7 +41,6 @@ const pillars: PillarItem[] = [
   },
   {
     id: 'produk',
-    number: '03',
     label: 'Produk',
     headline: 'Prototipe & pengalaman digital',
     caption: 'Menerjemahkan temuan komunikasi dan kapabilitas teknologi menjadi produk siap uji.',
@@ -223,7 +219,6 @@ export function HomeHero() {
                     className={`hero-art__tab ${isSelected ? 'is-active' : ''}`}
                     onClick={() => setActiveId(pillar.id)}
                   >
-                    <span>{pillar.number}</span>
                     {pillar.label}
                   </button>
                 );
@@ -242,9 +237,7 @@ export function HomeHero() {
 
           <div className="hero-art__bottom">
             <div className="hero-art__copy">
-              <strong>
-                {activePillar.number} · {activePillar.headline}
-              </strong>
+              <strong>{activePillar.headline}</strong>
               <p>{activePillar.caption}</p>
             </div>
             <Link href={activePillar.href} className="hero-art__link">

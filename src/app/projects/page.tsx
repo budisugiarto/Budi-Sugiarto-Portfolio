@@ -10,7 +10,6 @@ export default function Projects() {
   return (
     <main>
       <PageHero
-        number="03"
         label="Proyek"
         title="Proyek."
         description="Karya nyata di persimpangan transformasi website korporat, riset teknologi imersif (VR), dan pelaporan strategis."
@@ -31,7 +30,7 @@ export default function Projects() {
       <section id="project-list" className="shell page-section">
         <div className="section-heading">
           <div>
-            <SectionLabel number="01">Daftar proyek</SectionLabel>
+            <SectionLabel>Daftar proyek</SectionLabel>
             <h2>Portofolio pilihan</h2>
           </div>
           <span className="project-count">{projects.length} proyek</span>
@@ -46,7 +45,7 @@ export default function Projects() {
                   <span className="project-card__tag">{project.category} · {project.format}</span>
                 </div>
                 <div className="project-card__content">
-                  <p className="project-card__number">{project.number} / {project.role}</p>
+                  <p className="project-card__number">{project.role}</p>
                   <h3>{project.title}</h3>
                   <p className="project-card__summary">{project.summary}</p>
                   <div className="project-card__actions">

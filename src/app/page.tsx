@@ -21,7 +21,7 @@ function ProjectCard({
         <span className="project-card__tag">{project.category} · {project.format}</span>
       </div>
       <div className="project-card__content">
-        <p className="project-card__number">{project.number} / {project.role}</p>
+        <p className="project-card__number">{project.role}</p>
         <h3>{project.title}</h3>
         <p className="project-card__summary">{project.homeSummary}</p>
         <div className="project-card__outcome">
@@ -47,7 +47,7 @@ export default function Home() {
       <section className="shell home-section home-projects">
         <div className="section-heading">
           <div>
-            <SectionLabel number="02">Bukti karya</SectionLabel>
+            <SectionLabel>Bukti karya</SectionLabel>
             <h2>Karya pilihan</h2>
           </div>
           <div className="home-projects__aside">

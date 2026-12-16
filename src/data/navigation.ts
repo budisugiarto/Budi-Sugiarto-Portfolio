@@ -1,9 +1,8 @@
 export const navigation = [
+  ['Beranda', '/'],
   ['Tentang', '/about'],
   ['Pengalaman', '/experience'],
   ['Proyek', '/projects'],
   ['Akademik', '/academia'],
-  ['Wawasan', '/insight'],
-  ['Pencapaian', '/achievement'],
   ['Kontak', '/contact'],
 ] as const;

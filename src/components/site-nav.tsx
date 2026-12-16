@@ -11,7 +11,9 @@ export function SiteNav({ className }: { className?: string }) {
   const linkRefs = useRef(new Map<string, HTMLAnchorElement>());
   const [hoveredHref, setHoveredHref] = useState<string | null>(null);
   const [indicator, setIndicator] = useState({ left: 0, width: 0, visible: false });
-  const activeHref = navigation.find(([, href]) => pathname === href || pathname.startsWith(`${href}/`))?.[1] ?? null;
+  const isRouteActive = (href: string) =>
+    href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
+  const activeHref = navigation.find(([, href]) => isRouteActive(href))?.[1] ?? null;
   const highlightedHref = hoveredHref ?? activeHref;
 
   const updateIndicator = useCallback(() => {
@@ -51,7 +53,7 @@ export function SiteNav({ className }: { className?: string }) {
       }}
     >
       {navigation.map(([label, href]) => {
-        const active = pathname === href || pathname.startsWith(`${href}/`);
+        const active = isRouteActive(href);
         const highlighted = highlightedHref === href;
 
         return (
