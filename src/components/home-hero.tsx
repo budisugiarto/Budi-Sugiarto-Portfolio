@@ -31,6 +31,9 @@ export function HomeHero() {
           scrollDistance > 0
             ? Math.min(1, Math.max(0, -section.getBoundingClientRect().top / scrollDistance))
             : 0;
+        const visual = section.querySelector<HTMLElement>('.hero-art');
+        visual?.style.setProperty('--hero-art-opacity', (1 - progress * 0.45).toFixed(3));
+        visual?.style.setProperty('--hero-art-scale', (1 - progress * 0.08).toFixed(3));
         const nextVisual = Math.min(visuals.length - 1, Math.floor(progress * visuals.length));
 
         setActiveVisual((current) => current === nextVisual ? current : nextVisual);

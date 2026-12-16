@@ -749,6 +749,9 @@ a {
 .home-hero__sticky {
   top: var(--hero-header-height);
   height: calc(100vh - var(--hero-header-height));
+  background-image: linear-gradient(#102d2994, #102d29c2), url("/images/dark-wall.jpg");
+  background-position: center;
+  background-size: cover;
   position: sticky;
 }
 
@@ -881,8 +884,10 @@ a {
 .hero-art {
   background: var(--forest);
   color: #fff;
-  border-radius: 18px;
   min-height: clamp(280px, 48vh, 430px);
+  filter: opacity(var(--hero-art-opacity, 1));
+  scale: var(--hero-art-scale, 1);
+  border-radius: 18px;
   position: relative;
   overflow: hidden;
   box-shadow: 0 18px 45px #17221f1f;
@@ -2245,6 +2250,11 @@ a {
   .hero-art__image {
     transition: none;
     transform: none;
+  }
+
+  .hero-art {
+    filter: none;
+    scale: 1;
   }
 
   .button, .focus-list__item, .interest-card, .site-nav__indicator {
