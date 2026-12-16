@@ -163,7 +163,7 @@ async function ProjectDetail({ params }) {
                             delay: 0.15,
                             className: "project-detail-hero__visual",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: "Visual utama proyek"
+                                children: project.category
                             }, void 0, false, {
                                 fileName: "[project]/src/app/projects/[slug]/page.tsx",
                                 lineNumber: 59,
@@ -392,7 +392,7 @@ const projects = [
         summary: 'Riset kebutuhan, perancangan pengalaman, dan pengembangan solusi berbasis pengguna.',
         category: 'Produk',
         format: 'Studi kasus',
-        status: 'Dalam pengembangan',
+        status: 'Portofolio',
         role: 'Kontributor',
         challenge: 'Menerjemahkan kebutuhan pengguna dan tujuan bisnis menjadi solusi yang jelas dan dapat diuji.',
         approach: 'Menggabungkan riset pengguna, pemetaan alur, prototyping, dan validasi iteratif.',
@@ -405,7 +405,7 @@ const projects = [
         summary: 'Eksplorasi teknologi, analisis bukti, dan rekomendasi untuk keputusan produk.',
         category: 'Riset',
         format: 'Laporan riset',
-        status: 'Belum terverifikasi',
+        status: 'Riset',
         role: 'Peneliti',
         challenge: 'Mengidentifikasi peluang teknologi tanpa mengabaikan batasan, risiko, dan konteks pengguna.',
         approach: 'Melakukan telaah literatur, analisis komparatif, dan sintesis temuan menjadi rekomendasi.',
@@ -414,28 +414,10 @@ const projects = [
 ];
 const experiences = [
     {
-        period: '2022 - Sekarang',
-        role: 'Product Designer',
-        organization: 'Luman Automotive',
-        summary: 'Merancang pengalaman produk dan menjembatani kebutuhan pengguna dengan tim teknis.'
-    },
-    {
-        period: '2020 - 2022',
-        role: 'UX Designer',
-        organization: 'Nova Digital',
-        summary: 'Mengembangkan alur layanan dan prototipe untuk meningkatkan kejelasan pengalaman.'
-    },
-    {
-        period: '2018 - 2020',
-        role: 'UI Designer',
-        organization: 'Arcanum Tech',
-        summary: 'Membangun sistem visual dan antarmuka konsisten untuk produk digital.'
-    },
-    {
-        period: '2016 - 2018',
-        role: 'Design Intern',
-        organization: 'Pixel Studio',
-        summary: 'Mendukung riset, eksplorasi visual, dan dokumentasi proses desain.'
+        period: 'Profil',
+        role: 'Pengalaman profesional',
+        organization: 'Data belum ditambahkan',
+        summary: 'Informasi pengalaman akan diperbarui setelah data resmi dikonfirmasi.'
     }
 ];
 const achievements = [

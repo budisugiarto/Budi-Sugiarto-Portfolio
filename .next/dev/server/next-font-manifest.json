@@ -1,6 +1,16 @@
 {
-  "app": {},
-  "appUsingSizeAdjust": false,
+  "app": {
+    "[project]/src/app/about/page": [],
+    "[project]/src/app/academia/page": [],
+    "[project]/src/app/achievement/page": [],
+    "[project]/src/app/contact/page": [],
+    "[project]/src/app/experience/page": [],
+    "[project]/src/app/insight/page": [],
+    "[project]/src/app/page": [],
+    "[project]/src/app/projects/[slug]/page": [],
+    "[project]/src/app/projects/page": []
+  },
+  "appUsingSizeAdjust": true,
   "pages": {},
   "pagesUsingSizeAdjust": false
 }

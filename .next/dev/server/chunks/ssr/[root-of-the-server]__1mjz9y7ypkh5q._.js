@@ -23,19 +23,19 @@ const focusAreas = [
     {
         number: '01',
         title: 'Teknologi',
-        description: '[Bidang teknologi yang ditekuni]',
+        description: 'Eksplorasi teknologi untuk menyelesaikan kebutuhan nyata.',
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$cpu$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Cpu$3e$__["Cpu"]
     },
     {
         number: '02',
         title: 'Riset',
-        description: '[Metode atau fokus riset]',
+        description: 'Riset pengguna dan analisis bukti untuk keputusan yang lebih jelas.',
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$flask$2d$conical$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__FlaskConical$3e$__["FlaskConical"]
     },
     {
         number: '03',
         title: 'Produk',
-        description: '[Bidang produk yang diminati]',
+        description: 'Perancangan produk dari masalah hingga hasil yang dapat diuji.',
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$layers$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Layers3$3e$__["Layers3"]
     }
 ];
@@ -45,7 +45,7 @@ function AboutVisual() {
         "aria-hidden": "true",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             className: "about-visual__label",
-            children: "Teknologi · Riset · Produk"
+            children: "Teknologi, riset, dan produk"
         }, void 0, false, {
             fileName: "[project]/src/app/about/page.tsx",
             lineNumber: 36,
@@ -307,14 +307,14 @@ function About() {
                                 className: "about-principles__copy",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "[Prinsip kerja]"
+                                        children: "Memulai dari masalah, bukan dari asumsi."
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/about/page.tsx",
                                         lineNumber: 102,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "[Penjelasan singkat prinsip, cara berpikir, atau pendekatan yang digunakan dalam pekerjaan.]"
+                                        children: "Setiap keputusan dibangun melalui riset, pengujian, dan dokumentasi yang dapat ditinjau kembali."
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/about/page.tsx",
                                         lineNumber: 103,

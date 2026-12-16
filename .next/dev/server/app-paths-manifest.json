@@ -1,6 +1,11 @@
 {
   "/about/page": "app/about/page.js",
   "/academia/page": "app/academia/page.js",
+  "/achievement/page": "app/achievement/page.js",
+  "/contact/page": "app/contact/page.js",
   "/experience/page": "app/experience/page.js",
-  "/page": "app/page.js"
+  "/insight/page": "app/insight/page.js",
+  "/page": "app/page.js",
+  "/projects/[slug]/page": "app/projects/[slug]/page.js",
+  "/projects/page": "app/projects/page.js"
 }

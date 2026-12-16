@@ -1,7 +1,13 @@
-{"timestamp":"00:00:00.646","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:01.891","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:00:01.985","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:00:15.011","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
-{"timestamp":"00:00:15.064","source":"Server","level":"WARN","message":"[browser] \"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\""}
-{"timestamp":"00:00:43.283","source":"Server","level":"LOG","message":"✓ Compiled in 138ms"}
-{"timestamp":"00:00:56.756","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:10.160","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:38.799","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:45.171","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:04:20.536","source":"Server","level":"LOG","message":"✓ Compiled in 449ms"}
+{"timestamp":"00:07:36.413","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:10:42.197","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:11:22.446","source":"Server","level":"LOG","message":"✓ Compiled in 173ms"}
+{"timestamp":"00:11:23.353","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:12:12.587","source":"Server","level":"LOG","message":"✓ Compiled in 63ms"}
+{"timestamp":"00:17:39.402","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:23:18.747","source":"Server","level":"LOG","message":"✓ Compiled in 347ms"}
+{"timestamp":"00:24:03.159","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:26:24.442","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}

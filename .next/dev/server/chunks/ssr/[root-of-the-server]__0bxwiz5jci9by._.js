@@ -369,7 +369,7 @@ const projects = [
         summary: 'Riset kebutuhan, perancangan pengalaman, dan pengembangan solusi berbasis pengguna.',
         category: 'Produk',
         format: 'Studi kasus',
-        status: 'Dalam pengembangan',
+        status: 'Portofolio',
         role: 'Kontributor',
         challenge: 'Menerjemahkan kebutuhan pengguna dan tujuan bisnis menjadi solusi yang jelas dan dapat diuji.',
         approach: 'Menggabungkan riset pengguna, pemetaan alur, prototyping, dan validasi iteratif.',
@@ -382,7 +382,7 @@ const projects = [
         summary: 'Eksplorasi teknologi, analisis bukti, dan rekomendasi untuk keputusan produk.',
         category: 'Riset',
         format: 'Laporan riset',
-        status: 'Belum terverifikasi',
+        status: 'Riset',
         role: 'Peneliti',
         challenge: 'Mengidentifikasi peluang teknologi tanpa mengabaikan batasan, risiko, dan konteks pengguna.',
         approach: 'Melakukan telaah literatur, analisis komparatif, dan sintesis temuan menjadi rekomendasi.',
@@ -391,28 +391,10 @@ const projects = [
 ];
 const experiences = [
     {
-        period: '2022 - Sekarang',
-        role: 'Product Designer',
-        organization: 'Luman Automotive',
-        summary: 'Merancang pengalaman produk dan menjembatani kebutuhan pengguna dengan tim teknis.'
-    },
-    {
-        period: '2020 - 2022',
-        role: 'UX Designer',
-        organization: 'Nova Digital',
-        summary: 'Mengembangkan alur layanan dan prototipe untuk meningkatkan kejelasan pengalaman.'
-    },
-    {
-        period: '2018 - 2020',
-        role: 'UI Designer',
-        organization: 'Arcanum Tech',
-        summary: 'Membangun sistem visual dan antarmuka konsisten untuk produk digital.'
-    },
-    {
-        period: '2016 - 2018',
-        role: 'Design Intern',
-        organization: 'Pixel Studio',
-        summary: 'Mendukung riset, eksplorasi visual, dan dokumentasi proses desain.'
+        period: 'Profil',
+        role: 'Pengalaman profesional',
+        organization: 'Data belum ditambahkan',
+        summary: 'Informasi pengalaman akan diperbarui setelah data resmi dikonfirmasi.'
     }
 ];
 const achievements = [

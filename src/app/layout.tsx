@@ -17,19 +17,28 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {children}
         <footer className="site-footer">
           <div className="shell site-footer__top">
-            <div>
+            <div className="site-footer__brand">
               <strong>Budi Sugiarto</strong>
               <p>Teknologi, riset, dan produk.</p>
             </div>
-            <nav aria-label="Navigasi footer">
-              {navigation.map(([label, href]) => (
-                <Link key={href} href={href}>{label}</Link>
-              ))}
-            </nav>
+            <div className="site-footer__links">
+              <p className="site-footer__label">Jelajahi</p>
+              <nav aria-label="Navigasi footer">
+                {navigation.map(([label, href]) => (
+                  <Link key={href} href={href}>{label}</Link>
+                ))}
+              </nav>
+            </div>
+            <div className="site-footer__contact">
+              <p className="site-footer__label">Kontak langsung</p>
+              <a href="mailto:budisugiartofoam@gmail.com">
+                budisugiartofoam@gmail.com
+              </a>
+            </div>
           </div>
           <div className="shell site-footer__name" aria-hidden="true">BUDI SUGIARTO</div>
           <div className="shell site-footer__bottom">
-            <span>© 2025 Budi Sugiarto</span>
+            <span>© 2026 Budi Sugiarto</span>
           </div>
         </footer>
       </body>

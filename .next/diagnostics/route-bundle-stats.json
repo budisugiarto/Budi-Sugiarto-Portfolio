@@ -1,9 +1,9 @@
 [
   {
     "route": "/",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -14,9 +14,9 @@
   },
   {
     "route": "/about",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -27,9 +27,9 @@
   },
   {
     "route": "/academia",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -40,9 +40,9 @@
   },
   {
     "route": "/achievement",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -53,9 +53,9 @@
   },
   {
     "route": "/contact",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -66,9 +66,9 @@
   },
   {
     "route": "/experience",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -79,9 +79,9 @@
   },
   {
     "route": "/insight",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -92,9 +92,9 @@
   },
   {
     "route": "/projects",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -105,9 +105,9 @@
   },
   {
     "route": "/projects/[slug]",
-    "firstLoadUncompressedJsBytes": 469940,
+    "firstLoadUncompressedJsBytes": 470881,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/42bseio3t4x9l.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
@@ -118,9 +118,9 @@
   },
   {
     "route": "/_not-found",
-    "firstLoadUncompressedJsBytes": 469223,
+    "firstLoadUncompressedJsBytes": 470164,
     "firstLoadChunkPaths": [
-      ".next/static/chunks/0k_p7qcecj0ub.js",
+      ".next/static/chunks/3t7vrx2sg5wzz.js",
       ".next/static/chunks/3b2e2hlmp0878.js",
       ".next/static/chunks/2mq-pu4_mzyzw.js",
       ".next/static/chunks/2kditb2q_1a8m.js",
