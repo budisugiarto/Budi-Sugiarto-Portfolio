@@ -22,10 +22,11 @@ export function HomeContact() {
   return (
     <section className="shell home-section home-contact" aria-labelledby="home-contact-heading">
       <div className="home-contact__content">
-        <SectionLabel>Kontak</SectionLabel>
-        <h2 id="home-contact-heading">Mari berbincang.</h2>
+        <SectionLabel>Kontak &amp; Kolaborasi</SectionLabel>
+        <h2 id="home-contact-heading">Mari berkolaborasi.</h2>
         <p className="home-contact__desc">
-          Terbuka untuk diskusi akademik, kolaborasi riset komunikasi merek &amp; blockchain, maupun pengembangan produk digital.
+          Terbuka untuk diskusi seputar rencana kontribusi LPDP, riset Distributed Ledger Technology,
+          transformasi komunikasi korporat, serta pendampingan pendidikan vokasi.
         </p>
         <div className="home-contact__actions">
           <Link href="/contact" className="button button--primary">
@@ -50,12 +51,12 @@ export function HomeContact() {
         </div>
       </div>
 
-      <Link href="/contact" className="home-contact__visual">
+      <Link href="/contribution" className="home-contact__visual">
         <div className="home-contact__visual-top">
-          <span>NTU ’27 · Riset · Kolaborasi</span>
+          <span>LPDP Fully Funded · NTU M.Sc. Blockchain ’27</span>
         </div>
         <div className="home-contact__visual-bottom">
-          <strong>Diskusi · Kolaborasi · Karya</strong>
+          <strong>My Contribution to Indonesia</strong>
           <ArrowRight size={34} />
         </div>
       </Link>

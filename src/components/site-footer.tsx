@@ -16,8 +16,8 @@ export function SiteFooter() {
         <div className="site-footer__brand">
           <strong>{profileIdentity.name}</strong>
           <p className="site-footer__tagline">
-            <span>Corporate &amp; Brand Communication</span>
-            <span>M.Sc. Blockchain · NTU Singapore ’27</span>
+            <span>From Opportunity to Impact</span>
+            <span>LPDP Awardee · M.Sc. Blockchain NTU ’27</span>
           </p>
           <p className="site-footer__location">Jakarta · Singapore</p>
         </div>

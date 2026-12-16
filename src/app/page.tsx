@@ -29,7 +29,7 @@ function ProjectCard({
           <p>{project.homeOutcome}</p>
         </div>
         <div className="project-card__actions">
-          <Link href={`/projects/${project.slug}`} className="button button--primary">
+          <Link href={`/portfolio/${project.slug}`} className="button button--primary">
             Lihat studi kasus <ArrowUpRight size={15} />
           </Link>
         </div>
@@ -39,6 +39,8 @@ function ProjectCard({
 }
 
 export default function Home() {
+  const featuredProjects = projects.filter((item) => item.featuredOnHome).slice(0, 2);
+
   return (
     <main>
       <HomeHero />
@@ -47,18 +49,21 @@ export default function Home() {
       <section className="shell home-section home-projects">
         <div className="section-heading">
           <div>
-            <SectionLabel>Bukti karya</SectionLabel>
-            <h2>Karya pilihan</h2>
+            <SectionLabel>Karya &amp; Kemampuan Teknis</SectionLabel>
+            <h2>Portofolio pilihan</h2>
           </div>
           <div className="home-projects__aside">
-            <p>Dua karya pilihan di persimpangan produk digital korporat dan riset teknologi imersif.</p>
-            <Link href="/projects" className="text-link">
-              Lihat semua proyek ({projects.length}) <ArrowUpRight size={16} />
+            <p>
+              Bukti nyata perpaduan rekayasa perangkat lunak (UGMVerse VR) dan kepemimpinan
+              transformasi digital korporat (Website UT, UTGRID, &amp; ide produk blockchain).
+            </p>
+            <Link href="/portfolio" className="text-link">
+              Lihat semua portofolio ({projects.length}) <ArrowUpRight size={16} />
             </Link>
           </div>
         </div>
         <div className="project-grid">
-          {projects.slice(0, 2).map((project, index) => (
+          {featuredProjects.map((project, index) => (
             <ProjectCard
               key={project.slug}
               project={project}
@@ -67,15 +72,15 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="home-academic-ledger" aria-labelledby="home-academic-heading">
+        <div className="home-academic-ledger" aria-labelledby="home-contribution-heading">
           <div className="home-academic-ledger__head">
-            <h3 id="home-academic-heading">Kajian &amp; sorotan akademik</h3>
-            <Link href="/academia" className="text-link">
-              Selengkapnya di Akademik <ArrowUpRight size={15} />
+            <h3 id="home-contribution-heading">Kontribusi, Pendidikan &amp; Refleksi</h3>
+            <Link href="/contribution" className="text-link">
+              Selengkapnya di My Contribution <ArrowUpRight size={15} />
             </Link>
           </div>
           <div className="home-academic-ledger__list">
-            {profileIdentity.academicHighlights.map((item) => (
+            {profileIdentity.homeLedger.map((item) => (
               <Link href={item.href} key={item.tag} className="home-academic-ledger__row">
                 <span className="home-academic-ledger__tag">{item.tag}</span>
                 <div className="home-academic-ledger__body">
@@ -84,6 +89,24 @@ export default function Home() {
                 </div>
                 <span className="home-academic-ledger__cta">
                   {item.ctaLabel} <ArrowUpRight size={15} />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="home-three-questions" aria-labelledby="home-track-record-heading">
+          <div className="home-three-questions__head">
+            <SectionLabel>Rekam Jejak Kontribusi</SectionLabel>
+            <h3 id="home-track-record-heading">Tiga hal yang merangkum perjalanan ini</h3>
+          </div>
+          <div className="home-three-questions__grid">
+            {profileIdentity.threeQuestions.map((item) => (
+              <Link href={item.href} key={item.question} className="three-question-card">
+                <span className="three-question-card__q">{item.question}</span>
+                <p>{item.answer}</p>
+                <span className="three-question-card__cta">
+                  {item.cta} <ArrowUpRight size={14} />
                 </span>
               </Link>
             ))}

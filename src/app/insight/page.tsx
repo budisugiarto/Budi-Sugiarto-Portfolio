@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation';
 
 export default function InsightRedirect() {
-  redirect('/academia#publikasi');
+  redirect('/journal');
 }

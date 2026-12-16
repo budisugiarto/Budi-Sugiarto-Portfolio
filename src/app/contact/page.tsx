@@ -1,4 +1,4 @@
-import { ArrowUpRight, ExternalLink, Mail } from 'lucide-react';
+import { ArrowUpRight, Download, ExternalLink, Mail } from 'lucide-react';
 import { PageHero } from '@/components/page-hero';
 import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
@@ -8,17 +8,18 @@ export default function Contact() {
   return (
     <main>
       <PageHero
-        label="Kontak"
+        label="Kontak & Kolaborasi"
         title="Mari berbincang."
-        description="Untuk percakapan seputar Corporate & Brand Communication, Blockchain, riset, dan transformasi produk digital."
+        description="Terbuka untuk kolaborasi riset, diskusi seputar kontribusi LPDP dan Distributed Ledger Technology, transformasi digital, serta berbagi pengalaman pendidikan vokasi."
       />
       <section className="shell page-section contact-section">
         <Reveal>
           <SectionLabel>Kontak langsung</SectionLabel>
           <h2>Hubungi saya</h2>
           <p>
-            Terbuka untuk diskusi akademik, kolaborasi riset, maupun proyek transformasi komunikasi
-            dan teknologi melalui email atau LinkedIn.
+            Silakan terhubung melalui email maupun LinkedIn untuk mendiskusikan kolaborasi
+            akademik, riset blockchain, proyek teknologi &amp; komunikasi, atau berbagi cerita
+            perjalanan beasiswa.
           </p>
           <div className="contact-links">
             <a className="contact-email" href={`mailto:${profileIdentity.email}`}>
@@ -36,14 +37,24 @@ export default function Contact() {
               LinkedIn — Budi Sugiarto
               <ArrowUpRight size={18} />
             </a>
+            <a
+              className="contact-email"
+              href={profileIdentity.cvUrl}
+              download="Budi-Sugiarto-Profile.pdf"
+            >
+              <Download size={20} />
+              Unduh Profil Ringkas (PDF)
+              <ArrowUpRight size={18} />
+            </a>
           </div>
         </Reveal>
         <Reveal delay={0.12} className="contact-note">
-          <span>Domisili &amp; Studi</span>
-          <strong>Jakarta · Singapore ’27</strong>
+          <span>Domisili &amp; Rencana Studi</span>
+          <strong>Jakarta · NTU ’27</strong>
           <p>
-            Berbasis di Jakarta Metropolitan Area dan bersiap menempuh studi M.Sc. Blockchain di
-            Nanyang Technological University (NTU), Singapore.
+            Saat ini berbasis di Jakarta Metropolitan Area dan bersiap memulai studi M.Sc.
+            Blockchain di Nanyang Technological University, Singapore pada 2 Agustus 2027 dengan
+            dukungan Beasiswa LPDP.
           </p>
         </Reveal>
       </section>

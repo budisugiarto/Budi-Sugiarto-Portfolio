@@ -4,10 +4,12 @@ import {
   ArrowUpRight,
   Cpu,
   FlaskConical,
+  GraduationCap,
   Layers3,
 } from 'lucide-react';
 import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
+import { educationTimeline, personalStory } from '@/data/portfolio';
 
 const focusAreas = [
   {
@@ -15,27 +17,27 @@ const focusAreas = [
     category: 'Pengalaman Korporat',
     title: 'Corporate & Brand Communication',
     description:
-      '8+ tahun mengelola komunikasi korporat, identitas merek, CSR, RUPS, serta Annual & Sustainability Report di ekosistem United Tractors / Astra.',
+      '8 tahun mengelola komunikasi korporat, identitas merek, CSR pendidikan vokasi, RUPS, serta Annual & Sustainability Report di ekosistem United Tractors / Astra.',
     icon: FlaskConical,
     href: '/experience',
   },
   {
     tag: 'Teknologi',
     category: 'Studi & Riset',
-    title: 'Blockchain & Emerging Tech',
+    title: 'Blockchain, AI & Virtual Reality',
     description:
-      'M.Sc. Blockchain di Nanyang Technological University (NTU ’27) serta fondasi B.ASc. Computer Software Engineering dari UGM — termasuk AI dan Virtual Reality.',
+      'Lulusan D4 Computer Software Engineering UGM (IPK 3,52) dan penerima beasiswa LPDP untuk M.Sc. Blockchain di Nanyang Technological University (NTU ’27).',
     icon: Cpu,
-    href: '/academia',
+    href: '/contribution',
   },
   {
     tag: 'Produk',
     category: 'Eksekusi Digital',
-    title: 'Digital Product & Transformation',
+    title: 'Digital Transformation & Product Ideas',
     description:
-      'Memimpin peremajaan website korporat, Executive Dashboard Direksi, hingga pengalaman virtual interaktif dari ideasi sampai rilis.',
+      'Memimpin peremajaan website korporat, Executive Dashboard Direksi, keterlibatan UTGRID, UGMVerse VR, hingga konsep Money Tracker berbasis blockchain.',
     icon: Layers3,
-    href: '/projects',
+    href: '/portfolio',
   },
 ];
 
@@ -43,7 +45,7 @@ function AboutVisual() {
   return (
     <div className="about-visual" aria-hidden="true">
       <span className="about-visual__label">
-        NTU Singapore ’27 · UGM Software Engineering · United Tractors / Astra
+        SMK Negeri 7 Jakarta · UGM IPK 3,52 · United Tractors · LPDP NTU ’27
       </span>
     </div>
   );
@@ -55,18 +57,19 @@ export default function About() {
       <section className="about-hero grid-lines">
         <div className="shell about-hero__grid">
           <Reveal className="about-hero__copy">
-            <SectionLabel>Tentang</SectionLabel>
-            <h1>Tentang saya.</h1>
+            <SectionLabel>Tentang · Who is Budi?</SectionLabel>
+            <h1>Mengenal Budi.</h1>
             <p>
-              Saya Budi Sugiarto — profesional bisnis dan komunikasi dengan 8+ tahun pengalaman,
-              lulusan Software Engineering UGM, dan Incoming M.Sc. Blockchain di NTU Singapore (Class of 2027).
+              Tumbuh dari keluarga sederhana di Jakarta dan pendidikan kejuruan, berkarya 8 tahun di
+              ekosistem United Tractors sambil menuntaskan kuliah di UGM, hingga membawa amanah
+              LPDP menuju M.Sc. Blockchain di NTU Singapore.
             </p>
             <div className="button-row">
-              <Link href="/projects" className="button button--primary">
-                Lihat karya <ArrowUpRight size={16} />
+              <Link href="#pendidikan" className="button button--primary">
+                Education Journey <ArrowUpRight size={16} />
               </Link>
-              <Link href="/contact" className="button button--dark">
-                Hubungi saya
+              <Link href="/contribution" className="button button--dark">
+                My Contribution
               </Link>
             </div>
           </Reveal>
@@ -76,15 +79,96 @@ export default function About() {
         </div>
       </section>
 
-      <section className="shell about-section about-profile">
-        <SectionLabel>Profil</SectionLabel>
+      <section className="shell about-section about-principles" aria-labelledby="personal-story-heading">
+        <SectionLabel>Personal Background</SectionLabel>
+        <div className="about-principles__grid">
+          <h2 id="personal-story-heading">Akar &amp; cerita personal</h2>
+          <div className="about-story__copy">
+            <p className="about-story__quote">{personalStory.intro}</p>
+            <div className="about-story__body">
+              {personalStory.paragraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="shell about-section about-interests" aria-labelledby="values-heading">
+        <div className="about-interests__heading">
+          <div>
+            <SectionLabel>Personal Values</SectionLabel>
+            <h2 id="values-heading">Nilai yang membentuk</h2>
+          </div>
+          <p>
+            Tiga nilai sederhana yang diwarisi dari keluarga dan ditempa selama menjalani kuliah
+            sambil bekerja penuh waktu.
+          </p>
+        </div>
+        <div className="interest-grid">
+          {personalStory.values.map((value) => (
+            <Reveal className="value-card" key={value.title}>
+              <h3>{value.title}</h3>
+              <p>{value.detail}</p>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      <section id="pendidikan" className="shell about-section" aria-labelledby="education-journey-heading">
+        <div className="section-heading">
+          <div>
+            <SectionLabel>Education Journey</SectionLabel>
+            <h2 id="education-journey-heading">Perjalanan pendidikan</h2>
+          </div>
+          <p className="academia-lead">
+            Enam tonggak belajar dari masa SMK hingga rencana studi pascasarjana internasional—setiap
+            tahap bertumpu pada konsistensi dan kesempatan yang dimanfaatkan sungguh-sungguh.
+          </p>
+        </div>
+
+        <div className="education-timeline">
+          {educationTimeline.map((item, index) => (
+            <Reveal className="education-timeline__row" delay={index * 0.05} key={`${item.period}-${item.institution}`}>
+              <div className="education-timeline__period">
+                <span className="tabular-nums">{item.period}</span>
+                <small>{item.valueHighlighted}</small>
+              </div>
+              <div className="education-timeline__body">
+                <span className="education-timeline__track">{item.track}</span>
+                <h3>{item.institution}</h3>
+                <p>{item.summary}</p>
+                <p className="education-timeline__reflection">“{item.reflection}”</p>
+                <div className="education-timeline__footer">
+                  <span className="education-timeline__tags">{item.tags.join(' · ')}</span>
+                  <Link href={`/journal#${item.journalSlug}`} className="education-timeline__link">
+                    Baca refleksi <ArrowUpRight size={14} />
+                  </Link>
+                </div>
+              </div>
+              <span className="education-timeline__icon" aria-hidden="true">
+                <GraduationCap size={20} strokeWidth={1.6} />
+              </span>
+            </Reveal>
+          ))}
+        </div>
+
+        <div className="about-journey-cta">
+          <Link href="/journal#working-while-studying" className="text-link">
+            Baca cerita lengkap kuliah sambil bekerja di Jurnal <ArrowUpRight size={15} />
+          </Link>
+        </div>
+      </section>
+
+      <section className="shell about-section about-profile" aria-labelledby="bridge-heading">
+        <SectionLabel>Lintas Disiplin</SectionLabel>
         <div className="about-profile__grid">
-          <h2>Menjembatani komunikasi &amp; teknologi</h2>
+          <h2 id="bridge-heading">Menjembatani komunikasi &amp; teknologi</h2>
           <div>
             <p>
-              Kekuatan inti saya berada pada irisan bisnis, manusia, komunikasi, dan teknologi —
-              menerjemahkan tantangan organisasi menjadi inisiatif digital, narasi merek, dan solusi
-              yang terukur dampaknya.
+              Kekuatan inti saya berada pada irisan bisnis, manusia, komunikasi, dan rekayasa
+              perangkat lunak—menerjemahkan tantangan nyata menjadi narasi yang jelas dan sistem
+              digital yang dapat dipercaya.
             </p>
             <div className="focus-list">
               {focusAreas.map(({ category, title, description, icon: Icon, href }) => (
@@ -102,45 +186,6 @@ export default function About() {
               ))}
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="shell about-section about-principles">
-        <SectionLabel>Cara kerja</SectionLabel>
-        <div className="about-principles__grid">
-          <h2>Prinsip kerja</h2>
-          <div className="about-principles__copy">
-            <p>Memulai dari kebutuhan organisasi dan bukti lapangan, bukan asumsi.</p>
-            <p>
-              Mulai dari proyek sosial dan lingkungan, transformasi website korporat, hingga
-              prototipe Virtual Reality dan kajian teknologi blockchain — setiap karya dirancang
-              lintas fungsi agar relevan secara strategis maupun teknis.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="shell about-section about-interests">
-        <SectionLabel>Keahlian &amp; Minat</SectionLabel>
-        <div className="about-interests__heading">
-          <h2>Fokus saat ini</h2>
-          <p>
-            Digital Transformation, Business &amp; Technology, Emerging Technology (Blockchain, AI,
-            Virtual Reality), serta Technology Consulting.
-          </p>
-        </div>
-        <div className="interest-grid">
-          {focusAreas.map(({ tag, title, description, icon: Icon, href }) => (
-            <Link href={href} className="interest-card" key={title}>
-              <span className="interest-card__number">{tag}</span>
-              <Icon size={30} strokeWidth={1.5} />
-              <div>
-                <h3>{title}</h3>
-                <p>{description}</p>
-              </div>
-              <ArrowUpRight className="interest-card__arrow" size={20} />
-            </Link>
-          ))}
         </div>
       </section>
     </main>

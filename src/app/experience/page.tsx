@@ -4,30 +4,13 @@ import { ExperienceTimeline } from '@/components/experience-timeline';
 import { PageHero } from '@/components/page-hero';
 import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
-import { certifications, honorsAwards, profileIdentity } from '@/data/portfolio';
-
-const careerMetrics = [
-  {
-    label: 'Pengalaman Korporat',
-    value: '8+ Tahun',
-    detail: 'PT Global Service Indonesia · Ekosistem United Tractors',
-  },
-  {
-    label: 'Pelaporan & Tata Kelola',
-    value: '2019–2026',
-    detail: 'Annual Report, Sustainability Report & RUPS / AGMS',
-  },
-  {
-    label: 'Penghargaan Inovasi',
-    value: '5 Rekognisi',
-    detail: 'Tingkat korporat (UTVI), nasional (PKM, MBKM) & global (SNU)',
-  },
-  {
-    label: 'Sertifikasi Profesional',
-    value: '3 Kredensial',
-    detail: 'Komunikasi Korporat, Keberlanjutan & Kecerdasan Buatan',
-  },
-];
+import {
+  certifications,
+  honorsAwards,
+  impactMetrics,
+  professionalImpactAreas,
+  profileIdentity,
+} from '@/data/portfolio';
 
 export default function Experience() {
   const featuredHonors = honorsAwards.filter((item) => item.featured);
@@ -36,20 +19,20 @@ export default function Experience() {
   return (
     <main>
       <PageHero
-        label="Pengalaman & Pencapaian"
+        label="Portfolio of Impact"
         title="Pengalaman."
-        description="8+ tahun pengalaman di Corporate & Brand Communication, manajemen proyek digital, penghargaan inovasi, serta sertifikasi profesional."
+        description="Lebih dari sekadar daftar jabatan—delapan tahun perjalanan di ekosistem United Tractors yang memadukan komunikasi korporat, pendidikan vokasi (SOBAT), tata kelola perusahaan terbuka, hingga transformasi digital dan UTGRID."
         visual={
           <div className="page-hero__image page-hero__image--experience">
-            <span>PT Global Service Indonesia · United Tractors · Astra · JPMorganChase</span>
+            <span>United Tractors Ecosystem · 8 Tahun · Astra · JPMorganChase</span>
           </div>
         }
       >
-        <Link href="#timeline" className="button button--primary">
-          Linimasa karier <ArrowUpRight size={16} />
+        <Link href="#impact-areas" className="button button--primary">
+          6 Area Kontribusi <ArrowUpRight size={16} />
         </Link>
-        <Link href="#pencapaian" className="button button--outline">
-          Penghargaan &amp; sertifikasi
+        <Link href="#timeline" className="button button--outline">
+          Linimasa karier
         </Link>
         <a
           href={profileIdentity.cvUrl}
@@ -60,9 +43,12 @@ export default function Experience() {
         </a>
       </PageHero>
 
-      <section className="shell experience-summary-band" aria-label="Ringkasan pengalaman dan pencapaian">
+      <section
+        className="shell experience-summary-band"
+        aria-label="Data pendukung dampak profesional"
+      >
         <dl className="credential-strip experience-summary-strip">
-          {careerMetrics.map((item) => (
+          {impactMetrics.map((item) => (
             <div className="credential-strip__item" key={item.label}>
               <dt>{item.label}</dt>
               <dd>
@@ -74,6 +60,33 @@ export default function Experience() {
         </dl>
       </section>
 
+      <section
+        id="impact-areas"
+        className="shell page-section"
+        aria-labelledby="impact-areas-heading"
+      >
+        <div className="section-heading">
+          <div>
+            <SectionLabel>Portfolio of Impact</SectionLabel>
+            <h2 id="impact-areas-heading">Enam area kontribusi profesional</h2>
+          </div>
+          <p className="academia-lead">
+            Disusun bukan sebagai daftar tugas rutin, melainkan jejak peran kolaboratif lintas fungsi
+            selama delapan tahun di lingkungan United Tractors dan Grup Astra.
+          </p>
+        </div>
+
+        <div className="impact-area-grid">
+          {professionalImpactAreas.map((item, index) => (
+            <Reveal className="impact-area-card" delay={index * 0.05} key={item.area}>
+              <span className="impact-area-card__label">{item.area}</span>
+              <h3>{item.focus}</h3>
+              <p>{item.detail}</p>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
       <section id="timeline" className="shell page-section experience-timeline-section">
         <ExperienceTimeline />
       </section>
@@ -82,12 +95,12 @@ export default function Experience() {
         <div className="shell">
           <div className="section-heading experience-honors__head">
             <div>
-              <SectionLabel>Penghargaan &amp; Beasiswa</SectionLabel>
+              <SectionLabel>Beasiswa &amp; Rekognisi</SectionLabel>
               <h2 id="honors-heading">Honors &amp; Awards</h2>
             </div>
             <p className="experience-honors__aside">
-              Rekam prestasi dan pengakuan inovasi dari tingkat korporat, kompetisi mahasiswa
-              nasional, hingga forum startup global.
+              Amanah beasiswa serta pengakuan inovasi mulai dari tingkat daerah masa SMK, korporat,
+              kompetisi nasional, hingga forum startup global.
             </p>
           </div>
 

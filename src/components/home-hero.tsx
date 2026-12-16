@@ -8,7 +8,7 @@ import risetBackdrop from '@/assets/images/hero_riset_backdrop_1797430308428.jpg
 import teknologiBackdrop from '@/assets/images/hero_teknologi_backdrop_1797430308096.jpg';
 import produkBackdrop from '@/assets/images/hero_produk_backdrop_1797430307742.jpg';
 
-type PillarId = 'komunikasi' | 'blockchain' | 'produk';
+type PillarId = 'perjalanan' | 'teknologi' | 'kontribusi';
 
 type PillarItem = {
   id: PillarId;
@@ -22,36 +22,39 @@ type PillarItem = {
 
 const pillars: PillarItem[] = [
   {
-    id: 'komunikasi',
-    label: 'Komunikasi',
-    headline: 'Corporate & Brand Communication',
-    caption: 'Riset narasi korporat, reputasi merek, dan pemetaan kepercayaan pemangku kepentingan.',
-    href: '/academia',
-    ctaLabel: 'Lihat profil akademik',
+    id: 'perjalanan',
+    label: 'Perjalanan',
+    headline: 'Dari SMK Negeri 7 Jakarta ke UGM & UT',
+    caption:
+      'Menumbuhkan etos kerja dan rasa cukup dari keluarga sederhana hingga lulus D4 UGM (IPK 3,52) sambil berkarya 8 tahun di ekosistem United Tractors.',
+    href: '/about',
+    ctaLabel: 'Baca kisah lengkap',
     imageSrc: risetBackdrop.src,
   },
   {
-    id: 'blockchain',
-    label: 'Blockchain',
-    headline: 'Ekosistem & adopsi teknologi',
-    caption: 'Membandingkan mekanisme kepercayaan digital, tata kelola, dan komunikasi Web3.',
-    href: '/projects/riset-teknologi',
-    ctaLabel: 'Lihat kajian riset',
-    imageSrc: teknologiBackdrop.src,
+    id: 'teknologi',
+    label: 'Teknologi',
+    headline: 'UGMVerse VR, UTGRID & Sistem Digital',
+    caption:
+      'Mengubah tantangan komunikasi dan bisnis menjadi produk digital nyata—dari VR Unreal Engine 5.7 hingga Executive Dashboard.',
+    href: '/portfolio',
+    ctaLabel: 'Lihat portofolio teknologi',
+    imageSrc: produkBackdrop.src,
   },
   {
-    id: 'produk',
-    label: 'Produk',
-    headline: 'Prototipe & pengalaman digital',
-    caption: 'Menerjemahkan temuan komunikasi dan kapabilitas teknologi menjadi produk siap uji.',
-    href: '/projects/produk-digital',
-    ctaLabel: 'Lihat studi kasus',
-    imageSrc: produkBackdrop.src,
+    id: 'kontribusi',
+    label: 'Kontribusi',
+    headline: 'LPDP Fully Funded · NTU M.Sc. Blockchain ’27',
+    caption:
+      'Memperdalam Distributed Ledger Technology di Singapura (intake 2 Agustus 2027) untuk memperkuat sistem kepercayaan digital Indonesia.',
+    href: '/contribution',
+    ctaLabel: 'Lihat My Contribution',
+    imageSrc: teknologiBackdrop.src,
   },
 ];
 
 function PillarSchematic({ id }: { id: PillarId }) {
-  if (id === 'komunikasi') {
+  if (id === 'perjalanan') {
     return (
       <svg
         className="hero-art__schematic"
@@ -63,31 +66,23 @@ function PillarSchematic({ id }: { id: PillarId }) {
         <rect x="78" y="42" width="324" height="164" stroke="rgba(255,255,255,0.14)" strokeWidth="1" />
         <line x1="78" y1="124" x2="402" y2="124" stroke="rgba(255,255,255,0.22)" strokeWidth="1" />
         <line x1="240" y1="42" x2="240" y2="206" stroke="rgba(255,255,255,0.22)" strokeWidth="1" />
-        <rect
-          x="240"
-          y="54"
-          width="142"
-          height="70"
-          fill="rgba(254,206,4,0.12)"
-          stroke="rgba(254,206,4,0.45)"
-          strokeDasharray="3 3"
-        />
         <path
-          d="M 124 168 L 182 96 L 308 88 L 284 156"
-          stroke="rgba(255,255,255,0.36)"
-          strokeWidth="1.2"
-          strokeDasharray="3 4"
+          d="M 104 176 L 176 146 L 240 112 L 312 86 L 376 62"
+          stroke="rgba(254,206,4,0.65)"
+          strokeWidth="1.6"
+          strokeDasharray="4 4"
         />
-        <circle cx="124" cy="168" r="5" fill="#102d29" stroke="rgba(255,255,255,0.75)" strokeWidth="1.5" />
-        <circle cx="182" cy="96" r="5" fill="#102d29" stroke="rgba(255,255,255,0.75)" strokeWidth="1.5" />
-        <circle cx="284" cy="156" r="5" fill="#102d29" stroke="rgba(255,255,255,0.75)" strokeWidth="1.5" />
-        <circle cx="308" cy="88" r="18" fill="rgba(254,206,4,0.2)" stroke="rgba(254,206,4,0.65)" strokeWidth="1" />
-        <circle cx="308" cy="88" r="7" fill="#fece04" />
+        <circle cx="104" cy="176" r="5" fill="#102d29" stroke="rgba(255,255,255,0.8)" strokeWidth="1.5" />
+        <circle cx="176" cy="146" r="5" fill="#102d29" stroke="rgba(255,255,255,0.8)" strokeWidth="1.5" />
+        <circle cx="240" cy="112" r="5" fill="#102d29" stroke="rgba(255,255,255,0.8)" strokeWidth="1.5" />
+        <circle cx="312" cy="86" r="5" fill="#102d29" stroke="rgba(255,255,255,0.8)" strokeWidth="1.5" />
+        <circle cx="376" cy="62" r="16" fill="rgba(254,206,4,0.2)" stroke="rgba(254,206,4,0.7)" strokeWidth="1.2" />
+        <circle cx="376" cy="62" r="6" fill="#fece04" />
       </svg>
     );
   }
 
-  if (id === 'blockchain') {
+  if (id === 'kontribusi') {
     return (
       <svg
         className="hero-art__schematic"
@@ -160,7 +155,7 @@ function PillarSchematic({ id }: { id: PillarId }) {
 }
 
 export function HomeHero() {
-  const [activeId, setActiveId] = useState<PillarId>('komunikasi');
+  const [activeId, setActiveId] = useState<PillarId>('perjalanan');
   const activePillar = pillars.find((item) => item.id === activeId) ?? pillars[0];
 
   return (
@@ -181,11 +176,11 @@ export function HomeHero() {
             {profileIdentity.heroSummary}
           </p>
           <div className="button-row">
-            <Link href="/projects" className="button button--primary">
-              Jelajahi proyek <ArrowUpRight size={16} />
+            <Link href="/contribution" className="button button--primary">
+              My Contribution <ArrowUpRight size={16} />
             </Link>
-            <Link href="/academia" className="button button--dark home-hero__secondary-cta">
-              Profil &amp; Akademik
+            <Link href="/about" className="button button--dark home-hero__secondary-cta">
+              Kenali perjalanan
             </Link>
           </div>
         </div>
@@ -205,7 +200,7 @@ export function HomeHero() {
           <div className="hero-art__scrim" aria-hidden="true" />
 
           <div className="hero-art__top">
-            <div className="hero-art__tabs" role="tablist" aria-label="Tiga bidang fokus">
+            <div className="hero-art__tabs" role="tablist" aria-label="Tiga pilar perjalanan">
               {pillars.map((pillar) => {
                 const isSelected = pillar.id === activeId;
                 return (

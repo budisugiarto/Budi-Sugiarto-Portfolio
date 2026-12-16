@@ -15,7 +15,7 @@ export function Reveal({
   ...props
 }: RevealProps) {
   const elementRef = useRef<HTMLDivElement>(null);
-  const [isVisible, setIsVisible] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
 
   useEffect(() => {
     const element = elementRef.current;
@@ -26,7 +26,7 @@ export function Reveal({
     }
 
     const rect = element.getBoundingClientRect();
-    if (rect.top < window.innerHeight && rect.bottom > 0) {
+    if (rect.top < window.innerHeight + 160) {
       setIsVisible(true);
       return;
     }
@@ -38,7 +38,7 @@ export function Reveal({
           observer.unobserve(element);
         }
       },
-      { rootMargin: '0px 0px 0px 0px', threshold: 0.05 },
+      { rootMargin: '160px 0px 160px 0px', threshold: 0 },
     );
 
     observer.observe(element);

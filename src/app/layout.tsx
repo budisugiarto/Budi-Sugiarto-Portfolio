@@ -7,9 +7,9 @@ import '@fontsource/roboto/700.css';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Budi Sugiarto | Professional & Academic Portfolio',
+  title: 'Budi Sugiarto | From Opportunity to Impact',
   description:
-    'Portofolio profesional dan akademik Budi Sugiarto — Incoming Master’s Student at Nanyang Technological University (NTU), Class of 2027, berfokus pada Corporate & Brand Communication, Blockchain, dan produk digital.',
+    'Perjalanan belajar, pengalaman teknologi, dan rencana kontribusi Budi Sugiarto — Awardee LPDP & Incoming M.Sc. Blockchain di NTU Singapore (Class of 2027), lulusan D4 Software Engineering UGM, dengan 8 tahun pengalaman di ekosistem United Tractors.',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
