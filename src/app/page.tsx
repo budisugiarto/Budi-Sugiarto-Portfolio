@@ -1,11 +1,10 @@
 import Link from 'next/link';
 import {
-  ArrowDownRight,
   ArrowRight,
   ArrowUpRight,
   ChevronRight,
 } from 'lucide-react';
-import { Reveal } from '@/components/reveal';
+import { HomeHero } from '@/components/home-hero';
 import { SectionLabel } from '@/components/section-label';
 import { experiences, projects } from '@/data/portfolio';
 
@@ -43,40 +42,7 @@ function ProjectCard({
 export default function Home() {
   return (
     <main>
-      <section className="home-hero grid-lines">
-        <div className="shell home-hero__grid">
-          <Reveal className="home-hero__copy">
-            <p className="eyebrow">Portfolio</p>
-            <h1>
-              Budi
-              <br />
-              Sugiarto.
-            </h1>
-            <p className="home-hero__description">
-              Saya bekerja di persimpangan teknologi, riset, dan produk.
-            </p>
-            <div className="button-row">
-              <Link href="/projects" className="button button--primary">
-                Jelajahi proyek <ArrowUpRight size={16} />
-              </Link>
-              <Link href="/about" className="button button--dark">
-                Tentang saya
-              </Link>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.15} className="hero-art">
-            <div className="hero-art__meta">
-              <span>Teknologi</span>
-              <span>Riset dan produk</span>
-            </div>
-            <div className="hero-art__footer">
-              <span>Budi Sugiarto</span>
-              <ArrowDownRight size={24} />
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      <HomeHero />
 
       <section className="shell home-section home-about">
         <SectionLabel number="01">Profil</SectionLabel>
