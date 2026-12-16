@@ -1,13 +1,11 @@
 import Link from 'next/link';
-import {
-  ArrowRight,
-  ArrowUpRight,
-} from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { HomeHero } from '@/components/home-hero';
 import { HomeAbout } from '@/components/home-about';
+import { HomeContact } from '@/components/home-contact';
 import { ProjectSchematicVisual } from '@/components/project-schematic-visual';
 import { SectionLabel } from '@/components/section-label';
-import { projects } from '@/data/portfolio';
+import { profileIdentity, projects } from '@/data/portfolio';
 
 function ProjectCard({
   project,
@@ -53,14 +51,14 @@ export default function Home() {
             <h2>Karya pilihan</h2>
           </div>
           <div className="home-projects__aside">
-            <p>Satu proyek produk dan satu laporan riset. Pilih studi kasus untuk melihat peran dan hasilnya.</p>
+            <p>Dua karya pilihan di persimpangan produk digital korporat dan riset teknologi imersif.</p>
             <Link href="/projects" className="text-link">
-              Lihat semua proyek <ArrowUpRight size={16} />
+              Lihat semua proyek ({projects.length}) <ArrowUpRight size={16} />
             </Link>
           </div>
         </div>
         <div className="project-grid">
-          {projects.map((project, index) => (
+          {projects.slice(0, 2).map((project, index) => (
             <ProjectCard
               key={project.slug}
               project={project}
@@ -68,21 +66,32 @@ export default function Home() {
             />
           ))}
         </div>
+
+        <div className="home-academic-ledger" aria-labelledby="home-academic-heading">
+          <div className="home-academic-ledger__head">
+            <h3 id="home-academic-heading">Kajian &amp; sorotan akademik</h3>
+            <Link href="/academia" className="text-link">
+              Selengkapnya di Akademik <ArrowUpRight size={15} />
+            </Link>
+          </div>
+          <div className="home-academic-ledger__list">
+            {profileIdentity.academicHighlights.map((item) => (
+              <Link href={item.href} key={item.tag} className="home-academic-ledger__row">
+                <span className="home-academic-ledger__tag">{item.tag}</span>
+                <div className="home-academic-ledger__body">
+                  <strong>{item.title}</strong>
+                  <p>{item.summary}</p>
+                </div>
+                <span className="home-academic-ledger__cta">
+                  {item.ctaLabel} <ArrowUpRight size={15} />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
       </section>
 
-      <section className="shell home-section home-contact">
-        <div className="home-contact__content">
-          <SectionLabel number="03">Kontak</SectionLabel>
-          <h2>Mari berbincang.</h2>
-          <Link href="/contact" className="button button--primary">
-            Buka halaman kontak <ArrowUpRight size={16} />
-          </Link>
-        </div>
-        <div className="home-contact__visual" aria-hidden="true">
-          <span>Diskusi · Kolaborasi · Karya</span>
-          <ArrowRight size={36} />
-        </div>
-      </section>
+      <HomeContact />
     </main>
   );
 }

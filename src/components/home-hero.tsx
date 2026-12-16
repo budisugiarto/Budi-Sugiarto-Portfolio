@@ -3,11 +3,12 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
+import { profileIdentity } from '@/data/portfolio';
 import risetBackdrop from '@/assets/images/hero_riset_backdrop_1797430308428.jpg';
 import teknologiBackdrop from '@/assets/images/hero_teknologi_backdrop_1797430308096.jpg';
 import produkBackdrop from '@/assets/images/hero_produk_backdrop_1797430307742.jpg';
 
-type PillarId = 'riset' | 'teknologi' | 'produk';
+type PillarId = 'komunikasi' | 'blockchain' | 'produk';
 
 type PillarItem = {
   id: PillarId;
@@ -16,45 +17,45 @@ type PillarItem = {
   headline: string;
   caption: string;
   href: string;
+  ctaLabel: string;
   imageSrc: string;
-  imageAlt: string;
 };
 
 const pillars: PillarItem[] = [
   {
-    id: 'riset',
+    id: 'komunikasi',
     number: '01',
-    label: 'Riset',
-    headline: 'Pola pengamatan & bukti',
-    caption: 'Memahami kebutuhan pengguna dan bukti lapangan sebelum solusi dibentuk.',
-    href: '/projects/riset-teknologi',
+    label: 'Komunikasi',
+    headline: 'Corporate & Brand Communication',
+    caption: 'Riset narasi korporat, reputasi merek, dan pemetaan kepercayaan pemangku kepentingan.',
+    href: '/academia',
+    ctaLabel: 'Lihat profil akademik',
     imageSrc: risetBackdrop.src,
-    imageAlt: 'Komposisi prisma kaca dan kisi ukur kuningan di atas meja batu gelap',
   },
   {
-    id: 'teknologi',
+    id: 'blockchain',
     number: '02',
-    label: 'Teknologi',
-    headline: 'Irisan sistem & eksplorasi',
-    caption: 'Membandingkan arsitektur dan kelayakan teknologi sesuai batasan nyata.',
+    label: 'Blockchain',
+    headline: 'Ekosistem & adopsi teknologi',
+    caption: 'Membandingkan mekanisme kepercayaan digital, tata kelola, dan komunikasi Web3.',
     href: '/projects/riset-teknologi',
+    ctaLabel: 'Lihat kajian riset',
     imageSrc: teknologiBackdrop.src,
-    imageAlt: 'Lapisan kaca hijau gelap dan cincin logam konsentris dengan aksen cahaya kuning',
   },
   {
     id: 'produk',
     number: '03',
     label: 'Produk',
-    headline: 'Prototipe siap uji',
-    caption: 'Menerjemahkan temuan menjadi alur pengalaman dan prototipe yang dapat divalidasi.',
+    headline: 'Prototipe & pengalaman digital',
+    caption: 'Menerjemahkan temuan komunikasi dan kapabilitas teknologi menjadi produk siap uji.',
     href: '/projects/produk-digital',
+    ctaLabel: 'Lihat studi kasus',
     imageSrc: produkBackdrop.src,
-    imageAlt: 'Susunan bidang akrilik gelap bertingkat dengan sorotan cahaya hangat di permukaan hijau tua',
   },
 ];
 
 function PillarSchematic({ id }: { id: PillarId }) {
-  if (id === 'riset') {
+  if (id === 'komunikasi') {
     return (
       <svg
         className="hero-art__schematic"
@@ -90,7 +91,7 @@ function PillarSchematic({ id }: { id: PillarId }) {
     );
   }
 
-  if (id === 'teknologi') {
+  if (id === 'blockchain') {
     return (
       <svg
         className="hero-art__schematic"
@@ -163,14 +164,17 @@ function PillarSchematic({ id }: { id: PillarId }) {
 }
 
 export function HomeHero() {
-  const [activeId, setActiveId] = useState<PillarId>('riset');
+  const [activeId, setActiveId] = useState<PillarId>('komunikasi');
   const activePillar = pillars.find((item) => item.id === activeId) ?? pillars[0];
 
   return (
     <section className="home-hero grid-lines">
       <div className="shell home-hero__grid">
         <div className="home-hero__copy">
-          <p className="eyebrow">Portfolio</p>
+          <p className="eyebrow home-hero__role">
+            <span className="home-hero__role-dot" aria-hidden="true" />
+            {profileIdentity.heroEyebrow}
+          </p>
           <h1 aria-label="Budi Sugiarto.">
             <span className="home-hero__word home-hero__word--first">Budi</span>
             <br />
@@ -178,14 +182,14 @@ export function HomeHero() {
             <span className="home-hero__cursor" aria-hidden="true" />
           </h1>
           <p className="home-hero__description">
-            Saya bekerja di persimpangan teknologi, riset, dan produk.
+            {profileIdentity.heroSummary}
           </p>
           <div className="button-row">
             <Link href="/projects" className="button button--primary">
               Jelajahi proyek <ArrowUpRight size={16} />
             </Link>
-            <Link href="/about" className="button button--dark home-hero__secondary-cta">
-              Tentang saya
+            <Link href="/academia" className="button button--dark home-hero__secondary-cta">
+              Profil &amp; Akademik
             </Link>
           </div>
         </div>
@@ -205,7 +209,7 @@ export function HomeHero() {
           <div className="hero-art__scrim" aria-hidden="true" />
 
           <div className="hero-art__top">
-            <div className="hero-art__tabs" role="tablist" aria-label="Tiga bidang kerja">
+            <div className="hero-art__tabs" role="tablist" aria-label="Tiga bidang fokus">
               {pillars.map((pillar) => {
                 const isSelected = pillar.id === activeId;
                 return (
@@ -244,7 +248,7 @@ export function HomeHero() {
               <p>{activePillar.caption}</p>
             </div>
             <Link href={activePillar.href} className="hero-art__link">
-              Lihat studi kasus <ArrowUpRight size={15} />
+              {activePillar.ctaLabel} <ArrowUpRight size={15} />
             </Link>
           </div>
         </div>

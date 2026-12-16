@@ -2,12 +2,17 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SiteHeader } from '@/components/site-header';
 import { navigation } from '@/data/navigation';
+import { profileIdentity } from '@/data/portfolio';
 import '@fontsource/roboto/400.css';
 import '@fontsource/roboto/500.css';
 import '@fontsource/roboto/700.css';
 import './globals.css';
 
-export const metadata: Metadata = { title: 'Budi Sugiarto | Professional & Academic Portfolio', description: 'Professional and academic portfolio of Budi Sugiarto.' };
+export const metadata: Metadata = {
+  title: 'Budi Sugiarto | Professional & Academic Portfolio',
+  description:
+    'Portofolio profesional dan akademik Budi Sugiarto — Incoming Master’s Student at Nanyang Technological University (NTU), Class of 2027, berfokus pada Corporate & Brand Communication, Blockchain, dan produk digital.',
+};
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
@@ -18,8 +23,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <footer className="site-footer">
           <div className="shell site-footer__top">
             <div className="site-footer__brand">
-              <strong>Budi Sugiarto</strong>
-              <p>Teknologi, riset, dan produk.</p>
+              <strong>{profileIdentity.name}</strong>
+              <p>{profileIdentity.footerTagline}</p>
             </div>
             <div className="site-footer__links">
               <p className="site-footer__label">Jelajahi</p>
@@ -31,8 +36,16 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </div>
             <div className="site-footer__contact">
               <p className="site-footer__label">Kontak langsung</p>
-              <a href="mailto:budisugiartofoam@gmail.com">
-                budisugiartofoam@gmail.com
+              <a href={`mailto:${profileIdentity.email}`}>
+                {profileIdentity.email}
+              </a>
+              <a
+                href={profileIdentity.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="site-footer__linkedin"
+              >
+                LinkedIn Profile ↗
               </a>
             </div>
           </div>

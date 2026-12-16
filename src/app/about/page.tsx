@@ -12,28 +12,36 @@ import { SectionLabel } from '@/components/section-label';
 const focusAreas = [
   {
     number: '01',
-    title: 'Teknologi',
-    description: 'Eksplorasi teknologi untuk menyelesaikan kebutuhan nyata.',
-    icon: Cpu,
+    title: 'Corporate & Brand Communication',
+    description:
+      '8+ tahun mengelola komunikasi korporat, identitas merek, CSR, RUPS, serta Annual & Sustainability Report di ekosistem United Tractors / Astra.',
+    icon: FlaskConical,
+    href: '/experience',
   },
   {
     number: '02',
-    title: 'Riset',
-    description: 'Riset pengguna dan analisis bukti untuk keputusan yang lebih jelas.',
-    icon: FlaskConical,
+    title: 'Blockchain & Emerging Tech',
+    description:
+      'M.Sc. Blockchain di Nanyang Technological University (NTU ’27) serta fondasi B.ASc. Computer Software Engineering dari UGM — termasuk AI dan Virtual Reality.',
+    icon: Cpu,
+    href: '/academia',
   },
   {
     number: '03',
-    title: 'Produk',
-    description: 'Perancangan produk dari masalah hingga hasil yang dapat diuji.',
+    title: 'Digital Product & Transformation',
+    description:
+      'Memimpin peremajaan website korporat, Executive Dashboard Direksi, hingga pengalaman virtual interaktif dari ideasi sampai rilis.',
     icon: Layers3,
+    href: '/projects',
   },
 ];
 
 function AboutVisual() {
   return (
     <div className="about-visual" aria-hidden="true">
-      <span className="about-visual__label">Teknologi, riset, dan produk</span>
+      <span className="about-visual__label">
+        NTU Singapore ’27 · UGM Software Engineering · United Tractors / Astra
+      </span>
     </div>
   );
 }
@@ -47,9 +55,8 @@ export default function About() {
             <SectionLabel number="01">Tentang</SectionLabel>
             <h1>Tentang saya.</h1>
             <p>
-              Saya Budi Sugiarto.
-              <br />
-              Saya bekerja di persimpangan teknologi, riset, dan produk.
+              Saya Budi Sugiarto — profesional bisnis dan komunikasi dengan 8+ tahun pengalaman,
+              lulusan Software Engineering UGM, dan Incoming M.Sc. Blockchain di NTU Singapore (Class of 2027).
             </p>
             <div className="button-row">
               <Link href="/projects" className="button button--primary">
@@ -69,15 +76,16 @@ export default function About() {
       <section className="shell about-section about-profile">
         <SectionLabel number="01">Profil</SectionLabel>
         <div className="about-profile__grid">
-          <h2>Tiga bidang kerja</h2>
+          <h2>Menjembatani komunikasi &amp; teknologi</h2>
           <div>
             <p>
-              Teknologi, riset, dan produk adalah tiga bidang yang menjadi fokus
-              portofolio saya.
+              Kekuatan inti saya berada pada irisan bisnis, manusia, komunikasi, dan teknologi —
+              menerjemahkan tantangan organisasi menjadi inisiatif digital, narasi merek, dan solusi
+              yang terukur dampaknya.
             </p>
             <div className="focus-list">
-              {focusAreas.map(({ number, title, description, icon: Icon }) => (
-                <Link href="/projects" className="focus-list__item" key={title}>
+              {focusAreas.map(({ number, title, description, icon: Icon, href }) => (
+                <Link href={href} className="focus-list__item" key={title}>
                   <span className="focus-list__icon">
                     <Icon size={22} strokeWidth={1.7} />
                   </span>
@@ -99,27 +107,28 @@ export default function About() {
         <div className="about-principles__grid">
           <h2>Prinsip kerja</h2>
           <div className="about-principles__copy">
-            <p>Memulai dari masalah, bukan dari asumsi.</p>
+            <p>Memulai dari kebutuhan organisasi dan bukti lapangan, bukan asumsi.</p>
             <p>
-              Setiap keputusan dibangun melalui riset, pengujian, dan dokumentasi
-              yang dapat ditinjau kembali.
+              Mulai dari proyek sosial dan lingkungan, transformasi website korporat, hingga
+              prototipe Virtual Reality dan kajian teknologi blockchain — setiap karya dirancang
+              lintas fungsi agar relevan secara strategis maupun teknis.
             </p>
           </div>
         </div>
       </section>
 
       <section className="shell about-section about-interests">
-        <SectionLabel number="03">Minat</SectionLabel>
+        <SectionLabel number="03">Keahlian &amp; Minat</SectionLabel>
         <div className="about-interests__heading">
-          <h2>Bidang yang saya tekuni</h2>
+          <h2>Fokus saat ini</h2>
           <p>
-            Fokus utama yang terus berkembang melalui pekerjaan, penelitian,
-            dan pembelajaran.
+            Digital Transformation, Business &amp; Technology, Emerging Technology (Blockchain, AI,
+            Virtual Reality), serta Technology Consulting.
           </p>
         </div>
         <div className="interest-grid">
-          {focusAreas.map(({ number, title, description, icon: Icon }) => (
-            <Link href="/projects" className="interest-card" key={title}>
+          {focusAreas.map(({ number, title, description, icon: Icon, href }) => (
+            <Link href={href} className="interest-card" key={title}>
               <span className="interest-card__number">{number}</span>
               <Icon size={30} strokeWidth={1.5} />
               <div>

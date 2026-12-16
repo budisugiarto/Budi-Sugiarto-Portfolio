@@ -1,35 +1,36 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { SectionLabel } from '@/components/section-label';
+import { profileIdentity } from '@/data/portfolio';
 
 const approachSteps = [
   {
     number: '01',
     theme: 'sage',
     title: 'Pahami masalah',
-    field: 'Riset',
+    field: 'Komunikasi & Riset',
     description:
-      'Riset pengguna dan analisis bukti membantu memperjelas masalah sebelum solusi dibentuk.',
-    href: '/projects/riset-teknologi',
-    linkLabel: 'Lihat studi kasus riset',
+      'Menggali perspektif pemangku kepentingan, narasi merek, dan bukti empiris sebelum strategi maupun solusi dibentuk.',
+    href: '/academia',
+    linkLabel: 'Lihat latar akademik',
   },
   {
     number: '02',
     theme: 'forest',
     title: 'Jelajahi kemungkinan',
-    field: 'Teknologi',
+    field: 'Blockchain & Teknologi',
     description:
-      'Eksplorasi teknologi yang relevan dengan kebutuhan nyata, konteks, dan batasan masalah.',
+      'Menilai kelayakan arsitektur terdesentralisasi, tata kelola, serta implikasi komunikasi teknologi dalam konteks nyata.',
     href: '/projects/riset-teknologi',
-    linkLabel: 'Lihat studi kasus teknologi',
+    linkLabel: 'Lihat kajian teknologi',
   },
   {
     number: '03',
     theme: 'lime',
     title: 'Wujudkan solusi',
-    field: 'Produk',
+    field: 'Produk Digital',
     description:
-      'Temuan diterjemahkan menjadi pengalaman dan prototipe yang dapat diuji serta disempurnakan.',
+      'Menerjemahkan temuan riset menjadi pengalaman digital dan prototipe yang jelas, terpercaya, dan dapat diuji.',
     href: '/projects/produk-digital',
     linkLabel: 'Lihat studi kasus produk',
   },
@@ -38,29 +39,32 @@ const approachSteps = [
 export function HomeAbout() {
   return (
     <section className="shell home-section home-about" aria-labelledby="home-about-heading">
-      <SectionLabel number="01">Cara saya bekerja</SectionLabel>
+      <SectionLabel number="01">Profil &amp; Pendekatan</SectionLabel>
 
       <div className="home-about__intro">
         <h2 id="home-about-heading">Memulai dari masalah, bukan asumsi.</h2>
         <div className="home-about__intro-copy">
           <p>
-            Saya menghubungkan riset, teknologi, dan pemikiran produk untuk
-            merancang solusi yang relevan dan dapat diuji.
+            Sebagai Incoming Master’s Student di Nanyang Technological University (NTU) Class of 2027,
+            saya menghubungkan Corporate &amp; Brand Communication dengan ekosistem Blockchain dan pemikiran produk.
           </p>
-          <Link href="/about" className="text-link">
-            Lihat pendekatan lengkap <ArrowUpRight size={16} />
+          <Link href="/academia" className="text-link">
+            Lihat profil akademik <ArrowUpRight size={16} />
           </Link>
         </div>
       </div>
 
-      <ol className="home-about__timeline" aria-label="Urutan pendekatan">
-        {approachSteps.map((step) => (
-          <li key={step.number} className={`home-about__timeline-item home-about__timeline-item--${step.theme}`}>
-            <span className="home-about__timeline-number">{step.number}</span>
-            <span>{step.field}</span>
-          </li>
+      <dl className="credential-strip" aria-label="Ringkasan posisi profesional dan akademik">
+        {profileIdentity.credentials.map((item) => (
+          <div className="credential-strip__item" key={item.label}>
+            <dt>{item.label}</dt>
+            <dd>
+              <strong>{item.value}</strong>
+              <span>{item.detail}</span>
+            </dd>
+          </div>
         ))}
-      </ol>
+      </dl>
 
       <div className="home-about__stack">
         {approachSteps.map((step) => (
@@ -88,6 +92,9 @@ export function HomeAbout() {
       </div>
 
       <div className="home-about__actions">
+        <Link href="/about" className="text-link">
+          Tentang saya <ArrowUpRight size={16} />
+        </Link>
         <Link href="/projects" className="button button--primary">
           Jelajahi semua proyek <ArrowUpRight size={16} />
         </Link>
