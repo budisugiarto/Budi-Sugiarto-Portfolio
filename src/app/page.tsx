@@ -2,37 +2,35 @@ import Link from 'next/link';
 import {
   ArrowRight,
   ArrowUpRight,
-  ChevronRight,
 } from 'lucide-react';
 import { HomeHero } from '@/components/home-hero';
 import { HomeAbout } from '@/components/home-about';
 import { SectionLabel } from '@/components/section-label';
-import { experiences, projects } from '@/data/portfolio';
+import { projects } from '@/data/portfolio';
 
 function ProjectCard({
-  number,
-  title,
-  summary,
-  slug,
+  project,
   variant,
 }: {
-  number: string;
-  title: string;
-  summary: string;
-  slug: string;
+  project: (typeof projects)[number];
   variant: 'dark' | 'light';
 }) {
   return (
     <article className="project-card">
       <div className={`project-card__visual project-card__visual--${variant}`}>
+        <span className="project-card__tag">{project.category} / {project.format}</span>
       </div>
       <div className="project-card__content">
-        <p className="project-card__number">{number}</p>
-        <h3>{title}</h3>
-        <p className="project-card__summary">{summary}</p>
+        <p className="project-card__number">{project.number} / {project.role}</p>
+        <h3>{project.title}</h3>
+        <p className="project-card__summary">{project.homeSummary}</p>
+        <div className="project-card__outcome">
+          <span>{project.homeOutcomeLabel}</span>
+          <p>{project.homeOutcome}</p>
+        </div>
         <div className="project-card__actions">
-          <Link href={`/projects/${slug}`} className="button button--primary">
-            Lihat detail <ArrowUpRight size={15} />
+          <Link href={`/projects/${project.slug}`} className="button button--primary">
+            Lihat studi kasus <ArrowUpRight size={15} />
           </Link>
         </div>
       </div>
@@ -49,61 +47,30 @@ export default function Home() {
       <section className="shell home-section home-projects">
         <div className="section-heading">
           <div>
-            <SectionLabel number="02">Proyek</SectionLabel>
-            <h2>Proyek pilihan</h2>
+            <SectionLabel number="02">Bukti karya</SectionLabel>
+            <h2>Karya pilihan</h2>
           </div>
-          <Link href="/projects" className="text-link">
-            Lihat semua proyek <ArrowUpRight size={16} />
-          </Link>
+          <div className="home-projects__aside">
+            <p>Satu proyek produk dan satu laporan riset. Pilih studi kasus untuk melihat peran dan hasilnya.</p>
+            <Link href="/projects" className="text-link">
+              Lihat semua proyek <ArrowUpRight size={16} />
+            </Link>
+          </div>
         </div>
         <div className="project-grid">
-          <ProjectCard
-            number={projects[0].number}
-            title={projects[0].title}
-            summary={projects[0].summary}
-            slug={projects[0].slug}
-            variant="dark"
-          />
-          <ProjectCard
-            number={projects[1].number}
-            title={projects[1].title}
-            summary={projects[1].summary}
-            slug={projects[1].slug}
-            variant="light"
-          />
+          {projects.map((project, index) => (
+            <ProjectCard
+              key={project.slug}
+              project={project}
+              variant={index % 2 ? 'light' : 'dark'}
+            />
+          ))}
         </div>
-        <div className="section-pagination" aria-hidden="true">
-          <span className="section-pagination__active" />
-          <span />
-          <span />
-        </div>
-      </section>
-
-      <section className="shell home-section home-experience">
-        <div className="section-heading">
-          <div>
-            <SectionLabel number="03">Perjalanan</SectionLabel>
-            <h2>Pengalaman kerja</h2>
-          </div>
-          <Link href="/experience" className="text-link">
-            Buka linimasa <ArrowUpRight size={16} />
-          </Link>
-        </div>
-        <Link href="/experience" className="experience-preview">
-          <span className="experience-preview__period">{experiences[0].period}</span>
-          <span>
-            <strong>{experiences[0].role} · {experiences[0].organization}</strong>
-            <small>{experiences[0].summary}</small>
-          </span>
-          <span className="experience-preview__arrow">
-            <ChevronRight size={20} />
-          </span>
-        </Link>
       </section>
 
       <section className="shell home-section home-contact">
         <div className="home-contact__content">
-          <SectionLabel number="04">Kontak</SectionLabel>
+          <SectionLabel number="03">Kontak</SectionLabel>
           <h2>Mari berbincang.</h2>
           <Link href="/contact" className="button button--primary">
             Buka halaman kontak <ArrowUpRight size={16} />

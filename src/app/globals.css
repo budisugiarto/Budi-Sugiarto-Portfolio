@@ -101,7 +101,12 @@ a { color: inherit; text-decoration: none; }
 .home-about__actions { display: flex; align-items: center; justify-content: flex-end; gap: 28px; margin-top: 42px; }
 .text-link { display: inline-flex; align-items: center; gap: 7px; border-bottom: 1px solid var(--ink); padding-bottom: 5px; font-size: .84rem; font-weight: 600; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 50px; }
+.home-projects__aside { display: grid; max-width: 430px; justify-items: start; gap: 18px; }
+.home-projects__aside p { margin: 0; color: var(--text-secondary); font-size: .95rem; line-height: 1.6; }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.home-projects .project-grid { width: 75%; max-width: 1120px; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: start; gap: 28px; margin-right: auto; margin-left: auto; }
+.home-projects .project-card:nth-child(2) { margin-top: 86px; }
+.home-projects .project-card:nth-child(2) .project-card__visual { min-height: 240px; }
 .project-card { overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.18); }
 .project-card__visual { position: relative; min-height: 300px; overflow: hidden; }
 .project-card__visual--dark { background-image: linear-gradient(90deg, rgba(16,45,41,.2), rgba(16,45,41,.04)), url('/images/portfolio-hero.webp'); background-position: center; background-size: cover; color: #fff; }
@@ -109,22 +114,15 @@ a { color: inherit; text-decoration: none; }
 .project-card__tag, .project-card__caption { position: absolute; z-index: 3; font-size: .75rem; font-weight: 500; }
 .project-card__tag { top: 20px; left: 20px; }
 .project-card__caption { bottom: 18px; left: 20px; }
+.home-projects .project-card__tag { border-radius: 999px; padding: 7px 10px; background: rgba(16,45,41,.84); font-size: .68rem; }
 .project-card__content { padding: 26px; }
 .project-card__number { margin: 0 0 12px; color: var(--text-secondary); font-size: .75rem; font-weight: 500; }
 .project-card h3 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.55rem); line-height: 1; }
 .project-card__summary { margin: 9px 0 24px; color: var(--text-secondary); }
+.project-card__outcome { border-top: 1px solid var(--line); margin-bottom: 22px; padding-top: 14px; }
+.project-card__outcome span { color: var(--text-secondary); font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.project-card__outcome p { margin: 6px 0 0; font-size: .88rem; line-height: 1.55; }
 .project-card__actions { display: flex; flex-wrap: wrap; gap: 9px; }
-.section-pagination { display: flex; justify-content: center; gap: 7px; padding-top: 48px; }
-.section-pagination span { width: 38px; height: 2px; background: #c6ccc7; }
-.section-pagination .section-pagination__active { background: var(--ink); }
-
-.home-experience { border-top: 1px solid var(--line); }
-.experience-preview { display: grid; grid-template-columns: 180px 1fr 46px; align-items: center; gap: 28px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 30px 0; }
-.experience-preview__period { color: var(--text-secondary); font-size: .82rem; }
-.experience-preview strong { display: block; font-size: clamp(1.35rem, 2.5vw, 2.1rem); }
-.experience-preview small { display: block; margin-top: 7px; color: var(--text-secondary); font-size: .9rem; }
-.experience-preview__arrow { display: flex; width: 42px; height: 42px; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; }
-
 .home-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding-top: 0; }
 .home-contact__content, .home-contact__visual { min-height: 320px; border-radius: 22px; }
 .home-contact__content { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(32px, 5vw, 72px); background: #e8ebe5; }
@@ -141,7 +139,6 @@ a { color: inherit; text-decoration: none; }
 .site-footer__contact a { font-size: .84rem; overflow-wrap: anywhere; transition: color .2s ease; }
 .site-footer__contact a:hover { color: var(--lime); }
 .site-footer a:focus-visible { border-radius: 2px; outline: 2px solid var(--lime); outline-offset: 4px; }
-.site-footer__name { width: 100%; max-width: 1320px; margin: 0 auto; font-size: clamp(2rem, 10.8vw, 11rem); font-weight: 500; line-height: .82; text-align: center; white-space: nowrap; }
 .site-footer__bottom { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.15); margin-top: 42px; padding-top: 18px; padding-bottom: 22px; color: var(--text-inverse); font-size: .75rem; }
 
 .about-hero { border-bottom: 1px solid var(--line); }
@@ -263,7 +260,9 @@ a { color: inherit; text-decoration: none; }
   .home-about__card { min-height: 66vh; grid-template-columns: 1.1fr .9fr; gap: 24px; padding: 48px; }
   .home-about__card h3 { font-size: clamp(3rem, 6vw, 4.8rem); }
   .home-about__card-graphic { min-height: 240px; }
-  .project-grid { grid-template-columns: 1fr; }
+  .project-grid, .home-projects .project-grid { grid-template-columns: 1fr; }
+  .home-projects .project-grid { width: 100%; }
+  .home-projects .project-card:nth-child(2) { margin-top: 0; }
   .home-contact { grid-template-columns: 1fr; }
   .about-hero__grid { grid-template-columns: 1fr; }
   .about-hero__copy { padding-top: 26px; }
@@ -310,9 +309,9 @@ a { color: inherit; text-decoration: none; }
   .home-about__card-copy { max-width: 100%; }
   .home-about__actions { justify-content: flex-start; margin-top: 24px; }
   .section-heading { align-items: flex-start; flex-direction: column; margin-bottom: 36px; }
+  .home-projects__aside { gap: 14px; }
   .project-card__visual { min-height: 240px; }
-  .experience-preview { grid-template-columns: 1fr 42px; gap: 16px; }
-  .experience-preview__period { grid-column: 1 / -1; }
+  .home-projects .project-card:nth-child(2) .project-card__visual { min-height: 240px; }
   .home-contact { padding-top: 0; }
   .home-contact__content, .home-contact__visual { min-height: 280px; }
   .site-footer__top { grid-template-columns: 1fr; gap: 28px; padding-bottom: 42px; }

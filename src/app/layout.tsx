@@ -36,7 +36,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               </a>
             </div>
           </div>
-          <div className="shell site-footer__name" aria-hidden="true">BUDI SUGIARTO</div>
           <div className="shell site-footer__bottom">
             <span>© 2026 Budi Sugiarto</span>
           </div>
