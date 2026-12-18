@@ -1,4 +1,6 @@
+import { Suspense } from 'react';
 import { ArrowUpRight, Download, ExternalLink, Mail } from 'lucide-react';
+import { ContactCollaborationForm } from '@/components/contact-collaboration-form';
 import { PageHero } from '@/components/page-hero';
 import { Reveal } from '@/components/reveal';
 import { SectionLabel } from '@/components/section-label';
@@ -17,10 +19,15 @@ export default function Contact() {
           <SectionLabel>Kontak langsung</SectionLabel>
           <h2>Hubungi saya</h2>
           <p>
-            Silakan terhubung melalui email maupun LinkedIn untuk mendiskusikan kolaborasi
-            akademik, riset blockchain, proyek teknologi &amp; komunikasi, atau berbagi cerita
-            perjalanan beasiswa.
+            Silakan terhubung melalui email, formulir kolaborasi di bawah ini, maupun LinkedIn untuk
+            mendiskusikan kolaborasi akademik, riset blockchain, proyek teknologi &amp; komunikasi,
+            atau berbagi cerita perjalanan beasiswa.
           </p>
+
+          <Suspense fallback={null}>
+            <ContactCollaborationForm />
+          </Suspense>
+
           <div className="contact-links">
             <a className="contact-email" href={`mailto:${profileIdentity.email}`}>
               <Mail size={22} />

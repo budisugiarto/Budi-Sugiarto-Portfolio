@@ -6,128 +6,220 @@ export const profileIdentity = {
   location: 'Jakarta Metropolitan Area · Incoming NTU Singapore',
   themeHeadline: 'From Opportunity to Impact',
   themeSubtitle: 'A Journey of Learning, Technology, and Contribution',
-  shortRole: 'Awardee LPDP · Incoming M.Sc. Blockchain, NTU Singapore ’27',
-  heroEyebrow: 'From Opportunity to Impact · NTU M.Sc. Blockchain ’27',
+  shortRole: 'Digital Transformation Practitioner · Incoming M.Sc. Blockchain, NTU ’27',
+  heroEyebrow: 'Publikasi · Karir Industri · Share Teknologi',
   heroSummary:
-    'Perjalanan dari masa SMK di keluarga sederhana, 8 tahun berkarya di ekosistem United Tractors dan lulus D4 Software Engineering UGM sambil bekerja, hingga amanah LPDP menuju NTU Singapore untuk membawa teknologi yang berdampak bagi Indonesia.',
-  footerTagline: 'From Opportunity to Impact · M.Sc. Blockchain NTU ’27',
+    'Praktisi transformasi digital dan komunikasi korporat dengan 8 tahun pengalaman di ekosistem United Tractors, lulusan Software Engineering UGM, dan penerima beasiswa LPDP untuk M.Sc. Blockchain di NTU Singapore ’27.',
+  footerTagline: 'Publikasi · Karir · Share Teknologi · M.Sc. Blockchain NTU ’27',
   credentials: [
     {
-      label: 'Akar & Nilai',
-      value: 'SMK Negeri 7 Jakarta',
-      detail: 'Inovasi lingkungan & etos belajar dari keluarga sederhana',
+      label: 'Publikasi & Riset',
+      value: 'Paper VR · UGM 2026',
+      detail: 'Riset sistem tur pameran virtual Unreal Engine 5.7 & pengujian UAT',
     },
     {
-      label: 'Kesempatan & Komitmen',
-      value: 'UGM · IPK 3,52 (2026)',
-      detail: 'UT Inspiring Youth · Kuliah D4 TRPL sambil bekerja penuh waktu',
-    },
-    {
-      label: 'Jejak Profesional',
+      label: 'Rekam Jejak Karir',
       value: '8 Tahun · United Tractors',
-      detail: 'Corporate Communication, Digital Transformation & IT Multimedia',
+      detail: 'Transformasi digital, Executive Dashboard, merek & edukasi vokasi SOBAT',
     },
     {
-      label: 'Amanah Studi Lanjut',
-      value: 'LPDP Fully Funded · NTU ’27',
-      detail: 'M.Sc. Blockchain · Nanyang Technological University (Aug 2027)',
+      label: 'Teknologi & Produk',
+      value: 'VR · IoT · Blockchain',
+      detail: 'UGMVerse, keterlibatan UTGRID, Digital Signage & konsep Money Tracker DLT',
+    },
+    {
+      label: 'Riset Pascasarjana',
+      value: 'M.Sc. Blockchain · NTU ’27',
+      detail: 'Nanyang Technological University · LPDP Fully Funded (Intake Aug 2027)',
     },
   ],
-  journeyPhases: [
+  portalTracks: [
     {
-      id: 'beginning',
-      phase: 'The Beginning',
+      id: 'publications',
+      trackCode: 'Track 01 · Publikasi & Riset',
       theme: 'sage' as const,
-      field: 'Latar Belakang & Karakter',
-      title: 'Tumbuh dengan rasa cukup dan keberanian mencoba',
-      tag: 'Keluarga · SMK Negeri 7 · Lingkungan',
+      title: 'Publikasi Ilmiah & Kajian Blockchain',
       description:
-        'Tumbuh di keluarga sederhana bersama Bapak yang bergulat dengan limbah styrofoam dan Ibu yang berjualan makanan ringan mengajarkan bahwa keterbatasan bukan penghalang—inovasi awal di SMK justru membuka jalan menuju perwakilan inovasi lingkungan DKI Jakarta.',
-      href: '/about',
-      linkLabel: 'Baca kisah latar belakang',
+        'Dokumentasi riset terapan Unreal Engine di Sekolah Vokasi UGM (2026) serta analisis peluang dan batasan Distributed Ledger Technology (DLT) untuk keandalan data.',
+      highlights: [
+        'Paper VR Virtual Exhibition Tour (GDLC & UAT)',
+        'Matriks Peluang vs. Limitasi Blockchain',
+        'Riset Integritas Data · NTU Singapore ’27',
+      ],
+      href: '/journal#vr-exhibition-ugm',
+      linkLabel: 'Buka publikasi & jurnal',
     },
     {
-      id: 'opportunity',
-      phase: 'The Opportunity',
+      id: 'career',
+      trackCode: 'Track 02 · Karir & Sistem Korporat',
       theme: 'forest' as const,
-      field: 'Pendidikan & Karier Awal',
-      title: 'Mengubah kesempatan menjadi pijakan nyata',
-      tag: 'United Tractors · Beasiswa · UGM',
+      title: 'Portfolio of Impact · 8 Tahun Industri',
       description:
-        'Kesempatan berkarya di ekosistem United Tractors sejak 2016 serta beasiswa UT Inspiring Youth 2021 mempertemukan tanggung jawab profesional dengan studi D4 Teknologi Rekayasa Perangkat Lunak UGM hingga tuntas di tahun 2026.',
+        'Kepemimpinan proyek digital dan komunikasi strategis di ekosistem United Tractors—memadukan revitalisasi web, dashboard eksekutif, pelaporan korporat, dan program vokasi.',
+      highlights: [
+        'Website Revitalization & Executive Dashboard Direksi',
+        'Digital Signage Management · 100% sinkronisasi',
+        'Program SOBAT · 1.700+ sekolah & 25.000+ penerima',
+      ],
       href: '/experience',
-      linkLabel: 'Lihat Portfolio of Impact',
+      linkLabel: 'Lihat rekam jejak karier',
     },
     {
-      id: 'transformation',
-      phase: 'The Transformation',
-      theme: 'lime' as const,
-      field: 'Teknologi & Kepemimpinan',
-      title: 'Menjembatani komunikasi, bisnis, dan rekayasa digital',
-      tag: 'UGMVerse VR · UTGRID · Blockchain',
+      id: 'tech-sharing',
+      trackCode: 'Track 03 · Share Teknologi',
+      theme: 'paper' as const,
+      title: 'Arsitektur, Pipeline & Konsep Produk',
       description:
-        'Dari pengelolaan komunikasi korporat dan Executive Dashboard hingga membangun prototipe Virtual Reality UGMVerse dan konsep Money Tracker berbasis blockchain—pengalaman teknis mengasah cara pandang terhadap keandalan dan kepercayaan sistem.',
+        'Berbagi catatan teknis dan pembelajaran implementasi—mulai dari pipeline 3D real-time menuju Oculus Quest 2, sistem IoT/UTGRID, hingga rancangan aplikasi keuangan berbasis DLT.',
+      highlights: [
+        'Pipeline SketchUp → Twinmotion → Datasmith → UE 5.7',
+        'Keterlibatan dashboard & solusi IoT UTGRID',
+        'Konsep Money Tracker berbasis Blockchain (DLT)',
+      ],
       href: '/portfolio',
       linkLabel: 'Jelajahi karya teknologi',
     },
+  ],
+  portalShowcase: [
+    {
+      id: 'publications',
+      title: 'Publikasi Riset VR UGM',
+      meta: 'Paper & GDLC',
+      href: '/journal#vr-exhibition-ugm',
+      image: '/images/studio-riset.jpg',
+      alt: 'Visualisasi riset sistem pameran virtual berbasis Unreal Engine UGM',
+    },
+    {
+      id: 'career',
+      title: 'Portfolio of Impact UT',
+      meta: '8 Tahun Industri',
+      href: '/experience',
+      image: '/images/studio-produk.jpg',
+      alt: 'Rekam jejak transformasi digital dan komunikasi korporat United Tractors',
+    },
+    {
+      id: 'tech-sharing',
+      title: 'Arsitektur VR, IoT & DLT',
+      meta: 'Share Teknologi',
+      href: '/portfolio',
+      image: '/images/studio-teknologi.jpg',
+      alt: 'Arsitektur teknologi Unreal Engine 5.7, UTGRID, dan konsep DLT',
+    },
     {
       id: 'contribution',
-      phase: 'The Contribution',
-      theme: 'paper' as const,
-      field: 'Visi LPDP · My Contribution to Indonesia',
-      title: 'Membawa kepercayaan digital kembali untuk Indonesia',
-      tag: 'LPDP · NTU Singapore ’27 · DLT',
-      description:
-        'Melalui program Master of Science in Blockchain di NTU Singapore dengan dukungan penuh LPDP, komitmen ke depan berfokus pada penguatan kepercayaan, integritas data, dan kolaborasi ekosistem digital Indonesia.',
+      title: 'Agenda Blockchain NTU ’27',
+      meta: 'Riset & Kontribusi',
       href: '/contribution',
-      linkLabel: 'Baca My Contribution Blueprint',
+      image: '/images/dark-wall.jpg',
+      alt: 'Agenda studi M.Sc. Blockchain NTU Singapore dan kontribusi Indonesia',
     },
   ],
-  homeLedger: [
+  homeMetrics: [
     {
-      tag: 'My Contribution',
-      title: 'Blueprint Kontribusi LPDP: Kepercayaan Digital & Adopsi Blockchain untuk Indonesia',
-      summary:
-        'Memetakan urgensi integritas data, peluang sekaligus keterbatasan Distributed Ledger Technology (DLT), studi di NTU (intake 2 Agustus 2027), serta roadmap jangka pendek hingga panjang.',
-      ctaLabel: 'Baca halaman Kontribusi',
-      href: '/contribution',
+      id: 'tenure',
+      target: 8,
+      suffix: '+',
+      label: 'Year Career Digital Transformation',
     },
     {
-      tag: 'Education Journey',
-      title: 'Dari SMK Negeri 7 Jakarta, Beasiswa UT, D4 UGM (IPK 3,52), hingga NTU Singapore',
-      summary:
-        'Enam fase perjalanan pendidikan yang memperlihatkan konsistensi menuntaskan kuliah sambil bekerja penuh waktu dan menyiapkan langkah riset global.',
-      ctaLabel: 'Lihat linimasa pendidikan',
-      href: '/about#pendidikan',
+      id: 'projects',
+      target: 6,
+      suffix: '+',
+      label: 'Project',
     },
     {
-      tag: 'Journal & Publikasi',
-      title: 'Catatan Refleksi Personal & Publikasi Ilmiah VR Sekolah Vokasi UGM',
+      id: 'awards',
+      target: 6,
+      suffix: '+',
+      label: 'Recognitions',
+    },
+  ],
+  capabilityLogos: [
+    { id: 'sketchup', name: 'SketchUp Pro' },
+    { id: 'unreal', name: 'Unreal Engine' },
+    { id: 'twinmotion', name: 'Twinmotion' },
+    { id: 'web3', name: 'Web3 & DLT' },
+    { id: 'ai', name: 'Generative AI' },
+    { id: 'vr', name: 'Meta Quest' },
+    { id: 'react', name: 'React & Next.js' },
+    { id: 'iot', name: 'IoT & UTGRID' },
+  ],
+  researchAgenda: {
+    label: 'Agenda Riset · NTU Singapore (Aug 2027)',
+    program: 'Master of Science in Blockchain',
+    funding: 'LPDP Fully Funded · Incoming Intake 2 August 2027',
+    summary:
+      'Memperdalam riset Distributed Ledger Technology untuk menjembatani sistem enterprise dengan tata kelola data yang dapat diverifikasi.',
+    directions: [
+      {
+        title: 'Data Integrity & Verifiable Systems',
+        detail: 'Memastikan validitas data dari hulu hingga pencatatan kriptografis lintas sistem.',
+      },
+      {
+        title: 'Smart Contract Governance & Auditability',
+        detail: 'Mengevaluasi aturan bisnis deterministik beserta kepatuhan audit dan regulasi.',
+      },
+      {
+        title: 'Enterprise & Vocational Tech Transfer',
+        detail: 'Menerjemahkan riset global NTU ke solusi praktis industri dan literasi talenta digital.',
+      },
+    ],
+    href: '/contribution',
+    ctaLabel: 'Buka Contribution Blueprint',
+  },
+  homeTechNotes: [
+    {
+      tag: 'Publikasi Ilmiah · 2026',
+      title: 'Development of a VR-Based Virtual Exhibition Tour System Using Unreal Engine (UGM)',
       summary:
-        'Tujuh esai reflektif—termasuk From SMK to UGM, Working While Studying, dan The Journey to LPDP—bersama publikasi riset Unreal Engine serta dokumentasi sosial SOBAT Bercerita.',
-      ctaLabel: 'Buka Jurnal & Publikasi',
-      href: '/journal',
+        'Studi terapan merancang ruang pameran virtual Sekolah Vokasi UGM dengan Unreal Engine 5.7, Oculus Quest 2, metode GDLC, dan validasi UAT.',
+      ctaLabel: 'Baca publikasi',
+      href: '/journal#vr-exhibition-ugm',
+    },
+    {
+      tag: 'Catatan Teknologi · VR & GDLC',
+      title: 'Dari Aset CAD ke Real-Time VR: Pipeline SketchUp, Twinmotion, Datasmith & UE 5.7',
+      summary:
+        'Berbagi arsitektur konversi model 3D, optimasi frame rate headset VR mandiri, dan struktur evaluasi User Acceptance Testing.',
+      ctaLabel: 'Baca catatan teknologi',
+      href: '/journal#pipeline-vr-unreal-gdlc',
+    },
+    {
+      tag: 'Catatan Teknologi · DLT',
+      title: 'Peluang & Keterbatasan Blockchain untuk Integritas Data: Pelajaran dari Konsep Money Tracker',
+      summary:
+        'Membedah di mana kriptografi & distributed ledger memberi nilai nyata—serta di mana batas “garbage in, garbage out” dan biaya komputasi harus diantisipasi.',
+      ctaLabel: 'Baca analisis DLT',
+      href: '/journal#dlt-integrity-opportunities-limits',
+    },
+    {
+      tag: 'Sistem Korporat · Enterprise',
+      title: 'Menyelaraskan Revitalisasi Website, UTGRID & Digital Signage di Ekosistem United Tractors',
+      summary:
+        'Bagaimana tata kelola konten, arsitektur informasi, dan dashboard eksekutif disatukan dalam transformasi komunikasi digital perusahaan.',
+      ctaLabel: 'Lihat studi proyek',
+      href: '/portfolio/website-revitalization',
     },
   ],
   threeQuestions: [
     {
-      question: 'Who is Budi?',
+      question: 'Publikasi & Riset',
       answer:
-        'Tumbuh dari keluarga sederhana dan SMK Negeri 7 Jakarta dengan nilai rasa cukup dan kerja keras hingga menuntaskan sarjana terapan di UGM.',
-      href: '/about',
-      cta: 'Kenali perjalanan',
+        'Menghasilkan karya ilmiah VR di UGM (2026) dan mempersiapkan riset M.Sc. Blockchain di NTU Singapore untuk sistem data yang transparan dan terverifikasi.',
+      href: '/journal',
+      cta: 'Lihat publikasi & catatan',
     },
     {
-      question: 'What can Budi contribute?',
+      question: 'Karir & Sistem Korporat',
       answer:
-        'Delapan tahun pengalaman komunikasi korporat, program vokasi SOBAT, manajemen proyek digital UTGRID & website korporat, serta rekayasa VR (UGMVerse).',
+        'Delapan tahun mengelola komunikasi korporat, revitalisasi website, Executive Dashboard, UTGRID, serta program edukasi vokasi SOBAT (1.700+ sekolah).',
       href: '/experience',
-      cta: 'Lihat rekam kontribusi',
+      cta: 'Lihat Portfolio of Impact',
     },
     {
-      question: 'What will Budi do for Indonesia?',
+      question: 'Share Teknologi & Blueprint',
       answer:
-        'Mendalami M.Sc. Blockchain di NTU Singapore bersama LPDP untuk memperkuat integritas data, adopsi teknologi bertanggung jawab, dan literasi talenta digital.',
+        'Berbagi rancangan pipeline Unreal Engine 5.7, tata kelola sistem digital, kajian peluang vs. limitasi DLT, serta roadmap kontribusi Indonesia.',
       href: '/contribution',
       cta: 'Baca blueprint kontribusi',
     },
@@ -783,7 +875,11 @@ export const contributionBlueprint = {
   ],
 };
 
-export type JournalCategory = 'Refleksi Perjalanan' | 'Publikasi Ilmiah' | 'Sosial & Kemanusiaan';
+export type JournalCategory =
+  | 'Publikasi Ilmiah'
+  | 'Catatan Teknologi'
+  | 'Sosial & Kemanusiaan'
+  | 'Refleksi Perjalanan';
 
 export type JournalEntry = {
   slug: string;
@@ -815,6 +911,36 @@ export const journalEntries: JournalEntry[] = [
     ],
     linkHref: '/portfolio/ugmverse',
     linkLabel: 'Buka studi kasus UGMVerse',
+  },
+  {
+    slug: 'pipeline-vr-unreal-gdlc',
+    category: 'Catatan Teknologi',
+    meta: 'Share Teknologi · Spatial Computing & Unreal Engine 5.7',
+    title: 'Dari Model CAD ke Real-Time VR: Pipeline SketchUp, Twinmotion, Datasmith & GDLC',
+    angle: 'Arsitektur pipeline 3D dan pengujian UAT pada headset Oculus Quest 2',
+    summary:
+      'Catatan teknis mengenai pemisahan tahap pemodelan geometri, material real-time, integrasi aset melalui Datasmith, hingga alur Game Development Life Cycle untuk target perangkat VR mandiri.',
+    body: [
+      'Tantangan utama membangun pameran virtual berbasis VR bukanlah sekadar membuat ruangan 3D tampak realistis, melainkan menjaga performa tetap stabil saat dijalankan secara interaktif di headset seperti Oculus Quest 2.',
+      'Pemisahan tanggung jawab—SketchUp Pro untuk struktur presisi, Twinmotion untuk eksplorasi pencahayaan, serta Datasmith menuju Unreal Engine 5.7—memungkinkan iterasi visual berlangsung cepat tanpa merusak hirarki objek. Setiap iterasi diuji bertahap mengikuti siklus GDLC dan divalidasi langsung bersama pengguna melalui skenario User Acceptance Testing (UAT).',
+    ],
+    linkHref: '/portfolio/ugmverse',
+    linkLabel: 'Lihat detail arsitektur UGMVerse',
+  },
+  {
+    slug: 'dlt-integrity-opportunities-limits',
+    category: 'Catatan Teknologi',
+    meta: 'Share Teknologi · Distributed Ledger Technology & Integritas Data',
+    title: 'Peluang & Keterbatasan Blockchain untuk Integritas Data: Pelajaran dari Konsep Money Tracker',
+    angle: 'Evaluasi objektif kriptografi, smart contracts, dan batasan adopsi DLT',
+    summary:
+      'Berbagi kerangka berpikir kritis tentang kapan Distributed Ledger Technology relevan digunakan untuk auditabilitas dan verifikasi lintas pihak, serta risiko yang tetap harus dikelola.',
+    body: [
+      'Dalam diskusi transformasi digital, blockchain sering diposisikan secara berlebihan seolah menjadi solusi semua persoalan. Padahal, Distributed Ledger Technology hanya efektif jika masalah utamanya menyangkut kebutuhan verifikasi lintas organisasi, jejak perubahan yang tidak dapat dimanipulasi sepihak, dan mekanisme persetujuan terdistribusi.',
+      'Saat merumuskan konsep produk Money Tracker berbasis blockchain, pelajaran terpentingnya adalah batasan “garbage in, garbage out”: tanda tangan kriptografi menjamin integritas catatan di dalam ledger, tetapi keakuratan data dari hulu, keamanan manajemen kunci, efisiensi jaringan, serta tata kelola regulasi tetap menentukan keberhasilan implementasi nyata.',
+    ],
+    linkHref: '/contribution#blockchain-matrix',
+    linkLabel: 'Lihat Matriks Peluang vs. Keterbatasan DLT',
   },
   {
     slug: 'from-smk-to-ugm',
@@ -946,3 +1072,41 @@ export const journalEntries: JournalEntry[] = [
     linkLabel: 'Lihat konteks komunikasi',
   },
 ];
+
+export type ExternalTalkSession = {
+  id: string;
+  shortcode?: string;
+  fallbackImage?: string;
+  title: string;
+  year: string;
+  instagramUrl?: string;
+};
+
+export const externalTalkSessions: ExternalTalkSession[] = [
+  {
+    id: 'sobat-coaching-2026',
+    shortcode: 'DcF2Kf7zJZn',
+    title: 'Coaching Clinic #1 SOBAT Competition',
+    year: '2026',
+    instagramUrl: 'https://www.instagram.com/p/DcF2Kf7zJZn/',
+  },
+  {
+    id: 'sobat-rakornas-2024',
+    fallbackImage: '/images/studio-riset.jpg',
+    title: 'Rakornas & Edukasi Vokasi SOBAT',
+    year: '2024',
+  },
+  {
+    id: 'sobat-competition-2023',
+    fallbackImage: '/images/studio-teknologi.jpg',
+    title: 'Pembinaan & Sosialisasi SOBAT Competition',
+    year: '2023',
+  },
+  {
+    id: 'pkm-sharing-2021',
+    fallbackImage: '/images/studio-produk.jpg',
+    title: 'Berbagi Inovasi Teknologi & PKM-VGK',
+    year: '2021',
+  },
+];
+

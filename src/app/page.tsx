@@ -1,6 +1,7 @@
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Compass } from 'lucide-react';
 import { HomeHero } from '@/components/home-hero';
+import { HomeMetrics } from '@/components/home-metrics';
 import { HomeAbout } from '@/components/home-about';
 import { HomeContact } from '@/components/home-contact';
 import { ProjectSchematicVisual } from '@/components/project-schematic-visual';
@@ -18,7 +19,9 @@ function ProjectCard({
     <article className="project-card">
       <div className={`project-card__visual project-card__visual--${variant}`}>
         <ProjectSchematicVisual variant={variant} />
-        <span className="project-card__tag">{project.category} · {project.format}</span>
+        <span className="project-card__tag">
+          {project.category} · {project.format}
+        </span>
       </div>
       <div className="project-card__content">
         <p className="project-card__number">{project.role}</p>
@@ -40,28 +43,31 @@ function ProjectCard({
 
 export default function Home() {
   const featuredProjects = projects.filter((item) => item.featuredOnHome).slice(0, 2);
+  const { researchAgenda, homeTechNotes } = profileIdentity;
 
   return (
     <main>
       <HomeHero />
+      <HomeMetrics />
       <HomeAbout />
 
       <section className="shell home-section home-projects">
         <div className="section-heading">
           <div>
-            <SectionLabel>Karya &amp; Kemampuan Teknis</SectionLabel>
-            <h2>Portofolio pilihan</h2>
+            <SectionLabel>Artefak Riset &amp; Sistem</SectionLabel>
+            <h2>Karya &amp; rekayasa pilihan</h2>
           </div>
           <div className="home-projects__aside">
             <p>
-              Bukti nyata perpaduan rekayasa perangkat lunak (UGMVerse VR) dan kepemimpinan
-              transformasi digital korporat (Website UT, UTGRID, &amp; ide produk blockchain).
+              Implementasi nyata dari publikasi riset Unreal Engine 5.7 (UGMVerse) hingga kepemimpinan
+              transformasi website korporat, dashboard eksekutif, dan solusi IoT (UTGRID).
             </p>
             <Link href="/portfolio" className="text-link">
               Lihat semua portofolio ({projects.length}) <ArrowUpRight size={16} />
             </Link>
           </div>
         </div>
+
         <div className="project-grid">
           {featuredProjects.map((project, index) => (
             <ProjectCard
@@ -72,45 +78,58 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="home-academic-ledger" aria-labelledby="home-contribution-heading">
-          <div className="home-academic-ledger__head">
-            <h3 id="home-contribution-heading">Kontribusi, Pendidikan &amp; Refleksi</h3>
-            <Link href="/contribution" className="text-link">
-              Selengkapnya di My Contribution <ArrowUpRight size={15} />
-            </Link>
-          </div>
-          <div className="home-academic-ledger__list">
-            {profileIdentity.homeLedger.map((item) => (
-              <Link href={item.href} key={item.tag} className="home-academic-ledger__row">
-                <span className="home-academic-ledger__tag">{item.tag}</span>
-                <div className="home-academic-ledger__body">
-                  <strong>{item.title}</strong>
-                  <p>{item.summary}</p>
-                </div>
-                <span className="home-academic-ledger__cta">
-                  {item.ctaLabel} <ArrowUpRight size={15} />
-                </span>
+        <div className="home-research-desk" aria-labelledby="home-tech-notes-heading">
+          <div className="home-tech-feed">
+            <div className="home-academic-ledger__head">
+              <div>
+                <SectionLabel>Share Teknologi &amp; Publikasi</SectionLabel>
+                <h3 id="home-tech-notes-heading">Publikasi &amp; catatan arsitektur terbaru</h3>
+              </div>
+              <Link href="/journal" className="text-link">
+                Semua tulisan di Jurnal <ArrowUpRight size={15} />
               </Link>
-            ))}
-          </div>
-        </div>
+            </div>
 
-        <div className="home-three-questions" aria-labelledby="home-track-record-heading">
-          <div className="home-three-questions__head">
-            <SectionLabel>Rekam Jejak Kontribusi</SectionLabel>
-            <h3 id="home-track-record-heading">Tiga hal yang merangkum perjalanan ini</h3>
+            <div className="home-academic-ledger__list">
+              {homeTechNotes.map((item) => (
+                <Link href={item.href} key={item.title} className="home-tech-feed__row">
+                  <span className="home-academic-ledger__tag">{item.tag}</span>
+                  <div className="home-academic-ledger__body">
+                    <strong>{item.title}</strong>
+                    <p>{item.summary}</p>
+                  </div>
+                  <span className="home-academic-ledger__cta">
+                    {item.ctaLabel} <ArrowUpRight size={15} />
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
-          <div className="home-three-questions__grid">
-            {profileIdentity.threeQuestions.map((item) => (
-              <Link href={item.href} key={item.question} className="three-question-card">
-                <span className="three-question-card__q">{item.question}</span>
-                <p>{item.answer}</p>
-                <span className="three-question-card__cta">
-                  {item.cta} <ArrowUpRight size={14} />
-                </span>
+
+          <aside className="research-agenda-panel" aria-labelledby="research-agenda-heading">
+            <div className="research-agenda-panel__head">
+              <span>{researchAgenda.label}</span>
+              <Compass size={18} aria-hidden="true" />
+            </div>
+            <h3 id="research-agenda-heading">{researchAgenda.program}</h3>
+            <p className="research-agenda-panel__funding tabular-nums">{researchAgenda.funding}</p>
+            <p className="research-agenda-panel__summary">{researchAgenda.summary}</p>
+
+            <dl className="research-agenda-panel__tracks">
+              {researchAgenda.directions.map((dir) => (
+                <div key={dir.title}>
+                  <dt>{dir.title}</dt>
+                  <dd>{dir.detail}</dd>
+                </div>
+              ))}
+            </dl>
+
+            <div className="research-agenda-panel__foot">
+              <Link href={researchAgenda.href} className="button button--primary">
+                {researchAgenda.ctaLabel} <ArrowUpRight size={15} />
               </Link>
-            ))}
-          </div>
+            </div>
+          </aside>
         </div>
       </section>
 

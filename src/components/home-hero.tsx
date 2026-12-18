@@ -8,7 +8,7 @@ import risetBackdrop from '@/assets/images/hero_riset_backdrop_1797430308428.jpg
 import teknologiBackdrop from '@/assets/images/hero_teknologi_backdrop_1797430308096.jpg';
 import produkBackdrop from '@/assets/images/hero_produk_backdrop_1797430307742.jpg';
 
-type PillarId = 'perjalanan' | 'teknologi' | 'kontribusi';
+type PillarId = 'publikasi' | 'teknologi' | 'karir';
 
 type PillarItem = {
   id: PillarId;
@@ -22,39 +22,39 @@ type PillarItem = {
 
 const pillars: PillarItem[] = [
   {
-    id: 'perjalanan',
-    label: 'Perjalanan',
-    headline: 'Dari SMK Negeri 7 Jakarta ke UGM & UT',
+    id: 'publikasi',
+    label: 'Publikasi',
+    headline: 'Paper VR UGM (2026) & Riset Blockchain NTU ’27',
     caption:
-      'Menumbuhkan etos kerja dan rasa cukup dari keluarga sederhana hingga lulus D4 UGM (IPK 3,52) sambil berkarya 8 tahun di ekosistem United Tractors.',
-    href: '/about',
-    ctaLabel: 'Baca kisah lengkap',
+      'Karya ilmiah sistem pameran virtual Unreal Engine 5.7 serta kajian Distributed Ledger Technology (DLT) untuk integritas dan tata kelola data.',
+    href: '/journal#vr-exhibition-ugm',
+    ctaLabel: 'Baca publikasi & catatan',
     imageSrc: risetBackdrop.src,
   },
   {
     id: 'teknologi',
     label: 'Teknologi',
-    headline: 'UGMVerse VR, UTGRID & Sistem Digital',
+    headline: 'UGMVerse VR, UTGRID IoT & Konsep Money Tracker',
     caption:
-      'Mengubah tantangan komunikasi dan bisnis menjadi produk digital nyata—dari VR Unreal Engine 5.7 hingga Executive Dashboard.',
+      'Berbagi pipeline teknis dari SketchUp, Twinmotion, dan Datasmith ke Oculus Quest 2, sistem IoT/dashboard eksekutif, hingga rancangan aplikasi DLT.',
     href: '/portfolio',
-    ctaLabel: 'Lihat portofolio teknologi',
+    ctaLabel: 'Buka etalase teknologi',
     imageSrc: produkBackdrop.src,
   },
   {
-    id: 'kontribusi',
-    label: 'Kontribusi',
-    headline: 'LPDP Fully Funded · NTU M.Sc. Blockchain ’27',
+    id: 'karir',
+    label: 'Karir',
+    headline: '8 Tahun Transformasi Digital & Komunikasi Korporat',
     caption:
-      'Memperdalam Distributed Ledger Technology di Singapura (intake 2 Agustus 2027) untuk memperkuat sistem kepercayaan digital Indonesia.',
-    href: '/contribution',
-    ctaLabel: 'Lihat My Contribution',
+      'Memimpin revitalisasi website perusahaan, tata kelola merek, Digital Signage (100% sinkronisasi), dan program edukasi vokasi SOBAT (1.700+ sekolah).',
+    href: '/experience',
+    ctaLabel: 'Lihat rekam jejak karier',
     imageSrc: teknologiBackdrop.src,
   },
 ];
 
 function PillarSchematic({ id }: { id: PillarId }) {
-  if (id === 'perjalanan') {
+  if (id === 'karir') {
     return (
       <svg
         className="hero-art__schematic"
@@ -82,7 +82,7 @@ function PillarSchematic({ id }: { id: PillarId }) {
     );
   }
 
-  if (id === 'kontribusi') {
+  if (id === 'publikasi') {
     return (
       <svg
         className="hero-art__schematic"
@@ -155,32 +155,27 @@ function PillarSchematic({ id }: { id: PillarId }) {
 }
 
 export function HomeHero() {
-  const [activeId, setActiveId] = useState<PillarId>('perjalanan');
+  const [activeId, setActiveId] = useState<PillarId>('publikasi');
   const activePillar = pillars.find((item) => item.id === activeId) ?? pillars[0];
 
   return (
     <section className="home-hero grid-lines">
       <div className="shell home-hero__grid">
         <div className="home-hero__copy">
-          <p className="eyebrow home-hero__role">
-            <span className="home-hero__role-dot" aria-hidden="true" />
-            {profileIdentity.heroEyebrow}
-          </p>
+          <p className="eyebrow home-hero__role">{profileIdentity.heroEyebrow}</p>
           <h1 aria-label="Budi Sugiarto.">
             <span className="home-hero__word home-hero__word--first">Budi</span>
             <br />
             <span className="home-hero__word home-hero__word--second">Sugiarto.</span>
             <span className="home-hero__cursor" aria-hidden="true" />
           </h1>
-          <p className="home-hero__description">
-            {profileIdentity.heroSummary}
-          </p>
+          <p className="home-hero__description">{profileIdentity.heroSummary}</p>
           <div className="button-row">
-            <Link href="/contribution" className="button button--primary">
-              My Contribution <ArrowUpRight size={16} />
+            <Link href="/journal" className="button button--primary">
+              Publikasi &amp; Catatan Tech <ArrowUpRight size={16} />
             </Link>
-            <Link href="/about" className="button button--dark home-hero__secondary-cta">
-              Kenali perjalanan
+            <Link href="/experience" className="button button--dark home-hero__secondary-cta">
+              Rekam Jejak Karir
             </Link>
           </div>
         </div>
@@ -200,7 +195,7 @@ export function HomeHero() {
           <div className="hero-art__scrim" aria-hidden="true" />
 
           <div className="hero-art__top">
-            <div className="hero-art__tabs" role="tablist" aria-label="Tiga pilar perjalanan">
+            <div className="hero-art__tabs" role="tablist" aria-label="Tiga pilar portal">
               {pillars.map((pillar) => {
                 const isSelected = pillar.id === activeId;
                 return (
