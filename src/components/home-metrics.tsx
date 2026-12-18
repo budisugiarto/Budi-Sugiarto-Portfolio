@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
+import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
 import { profileIdentity } from '@/data/portfolio';
 
 type CapabilityId = (typeof profileIdentity.capabilityLogos)[number]['id'];
@@ -270,6 +272,7 @@ export function HomeMetrics() {
   const [scrollProgress, setScrollProgress] = useState(0);
   const [metricsVisible, setMetricsVisible] = useState(false);
   const [toolsVisible, setToolsVisible] = useState(false);
+  const [activeToolId, setActiveToolId] = useState<CapabilityId | null>(null);
   const [counts, setCounts] = useState<number[]>(() =>
     profileIdentity.homeMetrics.map((metric) => metric.target)
   );
@@ -450,6 +453,7 @@ export function HomeMetrics() {
 
   return (
     <section
+      id="impact-map"
       ref={stageRef}
       className={`home-impact-stage ${metricsVisible ? 'is-metrics-visible' : ''} ${
         toolsVisible ? 'is-tools-visible' : ''
@@ -576,20 +580,58 @@ export function HomeMetrics() {
         >
           <div className="shell capability-band__inner">
             <p className="capability-band__title">Technology &amp; Tools</p>
-            <ul className="capability-logo-grid">
-              {profileIdentity.capabilityLogos.map((tech, index) => (
-                <li
-                  key={tech.id}
-                  className="capability-logo-item"
-                  style={{ '--logo-index': index } as React.CSSProperties}
-                >
-                  <span className="capability-logo-item__mark">
-                    <CapabilityMark id={tech.id} />
-                  </span>
-                  <strong className="capability-logo-item__name">{tech.name}</strong>
-                </li>
-              ))}
+            <ul
+              className="capability-logo-grid"
+              onMouseLeave={() => setActiveToolId(null)}
+            >
+              {profileIdentity.capabilityLogos.map((tech, index) => {
+                const isActive = activeToolId === tech.id;
+                return (
+                  <li
+                    key={tech.id}
+                    className={`capability-logo-item ${isActive ? 'is-active' : ''}`}
+                    style={{ '--logo-index': index } as React.CSSProperties}
+                  >
+                    <Link
+                      href={tech.href}
+                      className="capability-logo-link"
+                      aria-label={`${tech.name} — ${tech.proof}`}
+                      onMouseEnter={() => setActiveToolId(tech.id)}
+                      onFocus={() => setActiveToolId(tech.id)}
+                      onBlur={() => setActiveToolId((prev) => (prev === tech.id ? null : prev))}
+                    >
+                      <span className="capability-logo-item__mark">
+                        <CapabilityMark id={tech.id} />
+                      </span>
+                      <strong className="capability-logo-item__name">{tech.name}</strong>
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
+
+            <div className="capability-band__proof" aria-live="polite">
+              {(() => {
+                const activeTool = profileIdentity.capabilityLogos.find(
+                  (item) => item.id === activeToolId
+                );
+                if (!activeTool) {
+                  return (
+                    <span className="capability-band__proof-hint">
+                      Sentuh atau klik teknologi untuk melihat bukti implementasi proyek
+                    </span>
+                  );
+                }
+                return (
+                  <span className="capability-band__proof-active">
+                    <strong>{activeTool.name}</strong>
+                    <span aria-hidden="true"> — </span>
+                    <span>{activeTool.proof}</span>
+                    <ArrowUpRight size={13} aria-hidden="true" />
+                  </span>
+                );
+              })()}
+            </div>
           </div>
         </div>
       </div>
