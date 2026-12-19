@@ -7,7 +7,7 @@ h1, h2, h3 { font-family: Roboto, sans-serif; font-weight: 500; letter-spacing: 
 a { color: inherit; text-decoration: none; }
 .reveal { opacity: 1; transform: translateY(0); transition: opacity .45s ease var(--reveal-delay, 0s), transform .45s ease var(--reveal-delay, 0s); }
 .reveal--visible { opacity: 1; transform: translateY(0); }
-.shell { margin: 0 auto; max-width: 1320px; padding: 0 28px; }
+.shell { margin: 0 auto; max-width: 1320px; padding: 0 clamp(28px, 3.5vw, 44px); }
 .eyebrow { color: var(--text-secondary); font-size: .78rem; font-weight: 500; }
 .grid-lines { background-image: linear-gradient(to right, rgba(23,34,31,.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(23,34,31,.06) 1px, transparent 1px); background-size: 70px 70px; }
 
@@ -32,7 +32,7 @@ a { color: inherit; text-decoration: none; }
 .mobile-menu nav a:last-child { border-bottom: 0; }
 
 .home-hero { --hero-header-height: 76px; display: flex; min-height: 100svh; flex-direction: column; border-bottom: 1px solid var(--line); background-color: var(--forest); background-image: linear-gradient(180deg, rgba(0,0,0,.64) 0%, rgba(0,0,0,.22) 34%, rgba(0,0,0,.18) 100%), linear-gradient(rgba(16,45,41,.58), rgba(16,45,41,.78)), url('/images/dark-wall.jpg'); background-repeat: no-repeat; background-position: center; background-size: cover; color: #fff; }
-.home-hero__grid { display: grid; width: 100%; margin: auto 0; grid-template-columns: 1fr 1.04fr; gap: clamp(32px, 5.5vw, 84px); align-items: center; padding-top: calc(var(--hero-header-height) + 28px); padding-bottom: 24px; }
+.home-hero__grid { display: grid; width: 100%; margin: auto; grid-template-columns: 1fr 1.04fr; gap: clamp(32px, 5.5vw, 84px); align-items: center; padding-top: calc(var(--hero-header-height) + 28px); padding-bottom: 24px; }
 .home-hero__copy .eyebrow { margin: 0 0 22px; color: rgba(255,255,255,.84); animation: home-copy-in .4s ease .05s both; }
 .home-hero__role { display: inline-flex; align-items: center; gap: 10px; font-size: .78rem; letter-spacing: .04em; line-height: 1.45; }
 .home-hero__role-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--lime); flex-shrink: 0; }
