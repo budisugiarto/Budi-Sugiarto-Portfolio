@@ -36,7 +36,7 @@ const BLOCK_PILLARS: BlockPillar[] = [
     id: 'transform',
     title: 'Transformasi Digital',
     meta: '8+ Tahun Ekosistem UT',
-    href: '/experience',
+    href: '/about#karir',
     ctaLabel: 'Lihat Rekam Jejak',
   },
   {

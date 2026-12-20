@@ -61,7 +61,7 @@ export const profileIdentity = {
         'Digital Signage Management · 100% sinkronisasi',
         'Program SOBAT · 1.700+ sekolah & 25.000+ penerima',
       ],
-      href: '/experience',
+      href: '/about#karir',
       linkLabel: 'Lihat rekam jejak karier',
     },
     {
@@ -93,7 +93,7 @@ export const profileIdentity = {
       id: 'career',
       title: 'Portfolio of Impact UT',
       meta: '8 Tahun Industri',
-      href: '/experience',
+      href: '/about#karir',
       image: '/images/studio-produk.jpg',
       alt: 'Rekam jejak transformasi digital dan komunikasi korporat United Tractors',
     },
@@ -253,8 +253,8 @@ export const profileIdentity = {
       question: 'Karir & Sistem Korporat',
       answer:
         'Delapan tahun mengelola komunikasi korporat, revitalisasi website, Executive Dashboard, UTGRID, serta program edukasi vokasi SOBAT (1.700+ sekolah).',
-      href: '/experience',
-      cta: 'Lihat Portfolio of Impact',
+      href: '/about#karir',
+      cta: 'Lihat rekam jejak karier',
     },
     {
       question: 'Share Teknologi & Blueprint',
@@ -267,95 +267,62 @@ export const profileIdentity = {
 };
 
 export const personalStory = {
-  intro:
-    'Kesempatan tidak selalu datang dari kondisi yang sempurna. Terkadang, kesempatan justru tumbuh dari kemauan untuk mencoba, belajar, dan memanfaatkan apa yang tersedia.',
+  eyebrow: 'Latar Belakang',
+  heading: 'Pengalaman, riset, & teknologi.',
   paragraphs: [
-    'Saya tumbuh dalam keluarga sederhana—dengan Bapak yang menjalani pekerjaan terkait limbah styrofoam dan Ibu yang berjualan makanan ringan. Dari keseharian itu saya belajar tentang rasa cukup, kerja keras, dan menghargai setiap peluang kecil tanpa kehilangan rasa ingin tahu.',
-    'Semasa menempuh pendidikan di SMK Negeri 7 Jakarta, ketertarikan pada teknologi, kreativitas, dan lingkungan mendorong saya terlibat aktif dalam kegiatan pengolahan limbah styrofoam, pameran, serta kompetisi inovasi—hingga dipercaya menjadi salah satu perwakilan inovasi lingkungan DKI Jakarta.',
-    'Nilai tersebut terus terbawa saat memasuki dunia profesional di lingkungan United Tractors dan menempuh pendidikan tinggi di Universitas Gadjah Mada sambil bekerja penuh waktu. Setiap tahap bukan semata pencapaian pribadi, melainkan amanah untuk terus belajar dan memberi manfaat balik.',
+    'Teknologi yang kuat selalu berdiri di atas sistem yang dapat diverifikasi dan komunikasi yang mudah dipercaya. Lebih dari delapan tahun berkarya di ekosistem PT Global Service Indonesia dan United Tractors, saya memimpin peremajaan website korporat, Executive Dashboard Direksi, tata kelola merek, hingga solusi IoT UTGRID.',
+    'Pengalaman industri tersebut diperkuat fondasi Software Engineering Universitas Gadjah Mada lewat riset Virtual Reality (UGMVerse), dan berlanjut menuju studi M.Sc. Blockchain di Nanyang Technological University, Singapura melalui beasiswa LPDP.',
   ],
-  values: [
-    {
-      title: 'Rasa Cukup & Konsistensi',
-      detail: 'Tetap berpijak pada kenyataan, menjaga komitmen hingga selesai (a promise to finish) meski di tengah beban kerja dan studi.',
-    },
-    {
-      title: 'Pembelajaran Lintas Disiplin',
-      detail: 'Menggabungkan kepekaan komunikasi dan kebutuhan manusia dengan ketelitian rekayasa perangkat lunak.',
-    },
-    {
-      title: 'Teknologi yang Bermanfaat Nyata',
-      detail: 'Menggunakan teknologi—mulai dari VR, dashboard operasional, hingga blockchain—untuk menjawab masalah nyata, bukan sekadar mengikuti tren.',
-    },
-  ],
+  ctaLabel: 'Baca Kisah Lengkap',
+  ctaHref: '/journal',
 };
 
-export const educationTimeline = [
+export const educationTimeline: Array<{
+  period: string;
+  level: string;
+  institution: string;
+  summary: string;
+  href?: string;
+  linkLabel?: string;
+}> = [
   {
-    period: 'SMK',
-    institution: 'SMK Negeri 7 Jakarta',
-    track: 'Pendidikan Awal · Fondasi dan Eksplorasi',
-    valueHighlighted: 'Fondasi dan eksplorasi',
+    period: '2027',
+    level: 'Pascasarjana · Incoming',
+    institution: 'Master of Science in Blockchain · Nanyang Technological University (NTU), Singapore',
     summary:
-      'Menumbuhkan ketertarikan pada teknologi, kreativitas, dan lingkungan melalui pengolahan limbah styrofoam, pameran karya, hingga menjadi perwakilan inovasi lingkungan DKI Jakarta.',
-    reflection: 'Langkah awal belajar bahwa keterbatasan kondisi tidak menghalangi kemauan mencoba.',
-    journalSlug: 'from-smk-to-ugm',
-    tags: ['Inovasi Lingkungan', 'Pengolahan Styrofoam', 'DKI Jakarta'],
+      'Rencana studi pascasarjana terfokus pada arsitektur Distributed Ledger Technology (DLT), tata kelola data terpercaya, dan auditabilitas sistem enterprise (Intake 2 Agustus 2027).',
+    href: '/contribution',
+    linkLabel: 'Buka Blueprint NTU ’27',
   },
   {
-    period: '2021',
-    institution: 'United Tractors Inspiring Youth Scholarship',
-    track: 'Beasiswa · Kesempatan Pendidikan',
-    valueHighlighted: 'Kesempatan pendidikan',
+    period: '2026',
+    level: 'Beasiswa Negara',
+    institution: 'Awardee Beasiswa LPDP · Kementerian Keuangan RI',
     summary:
-      'Memperoleh dukungan beasiswa kepemimpinan dan prestasi di lingkungan United Tractors yang membuka jalan menuju bangku perkuliahan.',
-    reflection: 'Pintu kepercayaan yang mengubah arah pendidikan dan tanggung jawab masa depan.',
-    journalSlug: 'the-opportunity-that-changed-my-life',
-    tags: ['UT Inspiring Youth', 'Beasiswa Prestasi'],
+      'Ditetapkan sebagai penerima beasiswa penuh pemerintah Indonesia untuk memperdalam kapabilitas teknologi terpercaya dan membawanya kembali bagi transformasi digital nasional.',
   },
   {
     period: '2021–2026',
-    institution: 'D4 Teknologi Rekayasa Perangkat Lunak, Universitas Gadjah Mada (UGM)',
-    track: 'Sarjana Terapan · Konsistensi dan Pembelajaran',
-    valueHighlighted: 'Konsistensi dan pembelajaran',
+    level: 'Sarjana Terapan (B.ASc.)',
+    institution: 'D4 Teknologi Rekayasa Perangkat Lunak · Universitas Gadjah Mada (UGM)',
     summary:
-      'Menjalani perkuliahan Computer Software Engineering di Sekolah Vokasi UGM secara penuh komitmen sambil tetap menjalankan tanggung jawab profesional di Jakarta.',
-    reflection: 'Ritme kerja di siang hari dan kuliah rekayasa perangkat lunak di malam hari melatih ketahanan.',
-    journalSlug: 'working-while-studying',
-    tags: ['Software Engineering', 'Kuliah Sambil Bekerja', 'VR & Web/API'],
+      'Menyelesaikan studi Computer Software Engineering di Sekolah Vokasi UGM sambil berkarya penuh waktu di Jakarta, termasuk merilis publikasi ilmiah sistem pameran virtual berbasis Unreal Engine (UGMVerse).',
+    href: '/portfolio/ugmverse',
+    linkLabel: 'Lihat Publikasi UGMVerse',
   },
   {
-    period: '2026',
-    institution: 'Lulus Universitas Gadjah Mada — IPK 3,52',
-    track: 'Kelulusan · Menuntaskan Komitmen',
-    valueHighlighted: 'Menuntaskan komitmen',
+    period: '2021',
+    level: 'Beasiswa Prestasi',
+    institution: 'United Tractors Inspiring Youth Scholarship',
     summary:
-      'Menyelesaikan gelar Bachelor of Applied Science (B.ASc.) dengan IPK 3,52 beserta publikasi riset sistem tur pameran virtual berbasis Unreal Engine (UGMVerse).',
-    reflection: 'Membuktikan janji pada diri sendiri untuk menuntaskan apa yang sudah dimulai.',
-    journalSlug: 'a-promise-to-finish',
-    tags: ['B.ASc. TRPL', 'IPK 3,52', 'Publikasi Ilmiah VR'],
+      'Meraih dukungan beasiswa kepemimpinan dan prestasi di ekosistem United Tractors yang membuka jalan menuju pendidikan tinggi rekayasa perangkat lunak.',
   },
   {
-    period: '2026',
-    institution: 'Penerima Beasiswa LPDP',
-    track: 'Amanah Negara · Kesempatan Melanjutkan Kontribusi',
-    valueHighlighted: 'Kesempatan melanjutkan kontribusi',
+    period: 'SMK',
+    level: 'Pendidikan Vokasi',
+    institution: 'SMK Negeri 7 Jakarta',
     summary:
-      'Ditetapkan sebagai Awardee Beasiswa LPDP (Fully Funded) untuk memperdalam kapabilitas teknologi terpercaya dan membawanya kembali bagi transformasi digital Indonesia.',
-    reflection: 'Amanah publik yang menuntut kejujuran arah riset dan rencana kontribusi nyata.',
-    journalSlug: 'the-journey-to-lpdp',
-    tags: ['LPDP Fully Funded', 'Komitmen Indonesia'],
-  },
-  {
-    period: '2027',
-    institution: 'Nanyang Technological University (NTU), Singapore',
-    track: 'Rencana Studi Pascasarjana · Pengembangan Keahlian Global',
-    valueHighlighted: 'Pengembangan keahlian global',
-    summary:
-      'Melanjutkan studi Master of Science in Blockchain (intake 2 Agustus 2027) dengan fokus pada Distributed Ledger Technology, tata kelola data, dan sistem digital terpercaya.',
-    reflection: 'Menyiapkan lompatan dari pendidikan vokasi Indonesia ke riset teknologi terpercaya global.',
-    journalSlug: 'from-ugm-to-ntu',
-    tags: ['M.Sc. Blockchain', 'Intake 2 Aug 2027', 'Blockchain & DLT'],
+      'Pendidikan kejuruan awal yang mengasah minat pada rekayasa teknologi dan inovasi lingkungan hingga dipercaya menjadi perwakilan inovasi lingkungan DKI Jakarta.',
   },
 ];
 
@@ -1022,7 +989,7 @@ export const journalEntries: JournalEntry[] = [
       'Menjalani pekerjaan penuh waktu di bidang komunikasi digital dan manajemen proyek sambil menempuh studi Software Engineering di UGM menuntut disiplin ritme harian yang ketat—berpindah dari koordinasi pemangku kepentingan di kantor ke tugas rekayasa perangkat lunak di malam hari dan akhir pekan.',
       'Di tengah keterbatasan waktu, tantangan terbesarnya bukan semata lelah fisik, melainkan menjaga kehadiran fokus di kedua sisi tanpa mengorbankan kualitas pekerjaan maupun integritas akademik.',
     ],
-    linkHref: '/experience',
+    linkHref: '/about#karir',
     linkLabel: 'Lihat perjalanan karier',
   },
   {
@@ -1094,7 +1061,7 @@ export const journalEntries: JournalEntry[] = [
     body: [
       'Melalui pendekatan bercerita yang manusiawi, publikasi SOBAT Bercerita mendokumentasikan kisah para pelajar, pendidik vokasi, dan komunitas binaan agar dampak inisiatif sosial terasa nyata dan menginspirasi kolaborasi lebih luas.',
     ],
-    linkHref: '/experience',
+    linkHref: '/about#karir',
     linkLabel: 'Lihat konteks Program SOBAT',
   },
   {

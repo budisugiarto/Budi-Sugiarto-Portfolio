@@ -1,192 +1,139 @@
 import Link from 'next/link';
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Cpu,
-  FlaskConical,
-  GraduationCap,
-  Layers3,
-} from 'lucide-react';
-import { Reveal } from '@/components/reveal';
+import { ArrowUpRight, ChevronRight } from 'lucide-react';
+import { AboutBridgeStage } from '@/components/about-bridge-stage';
+import { AboutHeroTimeline } from '@/components/about-hero-timeline';
+import { ExperienceTimeline } from '@/components/experience-timeline';
 import { SectionLabel } from '@/components/section-label';
 import { educationTimeline, personalStory } from '@/data/portfolio';
-
-const focusAreas = [
-  {
-    tag: 'Komunikasi',
-    category: 'Pengalaman Korporat',
-    title: 'Corporate & Brand Communication',
-    description:
-      '8 tahun mengelola komunikasi korporat, identitas merek, CSR pendidikan vokasi, RUPS, serta Annual & Sustainability Report di ekosistem United Tractors / Astra.',
-    icon: FlaskConical,
-    href: '/experience',
-  },
-  {
-    tag: 'Teknologi',
-    category: 'Studi & Riset',
-    title: 'Blockchain, AI & Virtual Reality',
-    description:
-      'Lulusan D4 Computer Software Engineering UGM (IPK 3,52) dan penerima beasiswa LPDP untuk M.Sc. Blockchain di Nanyang Technological University (NTU ’27).',
-    icon: Cpu,
-    href: '/contribution',
-  },
-  {
-    tag: 'Produk',
-    category: 'Eksekusi Digital',
-    title: 'Digital Transformation & Product Ideas',
-    description:
-      'Memimpin peremajaan website korporat, Executive Dashboard Direksi, keterlibatan UTGRID, UGMVerse VR, hingga konsep Money Tracker berbasis blockchain.',
-    icon: Layers3,
-    href: '/portfolio',
-  },
-];
-
-function AboutVisual() {
-  return (
-    <div className="about-visual" aria-hidden="true">
-      <span className="about-visual__label">
-        SMK Negeri 7 Jakarta · UGM IPK 3,52 · United Tractors · LPDP NTU ’27
-      </span>
-    </div>
-  );
-}
 
 export default function About() {
   return (
     <main>
-      <section className="about-hero grid-lines">
-        <div className="shell about-hero__grid">
-          <Reveal className="about-hero__copy">
-            <SectionLabel>Tentang · Who is Budi?</SectionLabel>
-            <h1>Mengenal Budi.</h1>
-            <p>
-              Tumbuh dari keluarga sederhana di Jakarta dan pendidikan kejuruan, berkarya 8 tahun di
-              ekosistem United Tractors sambil menuntaskan kuliah di UGM, hingga membawa amanah
-              LPDP menuju M.Sc. Blockchain di NTU Singapore.
-            </p>
-            <div className="button-row">
-              <Link href="#pendidikan" className="button button--primary">
-                Education Journey <ArrowUpRight size={16} />
-              </Link>
-              <Link href="/contribution" className="button button--dark">
-                My Contribution
-              </Link>
-            </div>
-          </Reveal>
-          <Reveal delay={0.15}>
-            <AboutVisual />
-          </Reveal>
-        </div>
-      </section>
+      <AboutHeroTimeline />
 
-      <section className="shell about-section about-principles" aria-labelledby="personal-story-heading">
-        <SectionLabel>Personal Background</SectionLabel>
-        <div className="about-principles__grid">
-          <h2 id="personal-story-heading">Akar &amp; cerita personal</h2>
-          <div className="about-story__copy">
-            <p className="about-story__quote">{personalStory.intro}</p>
-            <div className="about-story__body">
+      <section
+        id="latar-belakang"
+        className="about-bio-band"
+        aria-labelledby="background-heading"
+      >
+        <div className="shell about-bio__grid">
+          <div className="about-bio__portrait-col">
+            <figure className="about-bio__portrait-frame">
+              <img
+                src="/assets/aistudio/Budi_de9875ce.png"
+                alt="Potret Budi Sugiarto mengenakan kemeja putih dan memegang helm proyek United Tractors"
+                referrerPolicy="no-referrer"
+              />
+            </figure>
+
+            <svg
+              className="about-bio__signature"
+              viewBox="0 0 260 88"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M34 52 C37 35, 42 20, 44 19 C43 27, 38 41, 35 53 M37 25 C51 19, 59 27, 45 35 C58 35, 60 49, 39 51 M61 42 C60 49, 66 51, 71 43 C70 49, 74 50, 79 43 C84 37, 90 39, 89 45 C87 51, 80 51, 81 45 M90 36 C93 27, 97 21, 97 21 C93 34, 90 47, 95 49 C99 50, 104 46, 107 42 M109 35 L109 36 M108 42 C107 48, 110 50, 115 46"
+                stroke="currentColor"
+                strokeWidth="1.85"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              <path
+                d="M142 25 C132 21, 122 28, 130 35 C139 41, 135 53, 121 50 M139 42 C138 49, 143 51, 148 43 C147 49, 151 50, 156 43 C160 38, 166 40, 165 46 C163 54, 158 65, 151 66 C148 66, 153 56, 166 47 M170 36 L170 37 M169 43 C168 49, 171 50, 176 45 C180 40, 187 41, 186 47 C184 51, 178 50, 180 45 C183 47, 188 49, 192 43 C195 40, 198 41, 197 48 M206 25 C204 36, 201 47, 207 49 C211 50, 215 45, 218 42 M200 35 L214 33 M220 43 C219 49, 226 50, 229 44 C229 40, 222 40, 220 43"
+                stroke="currentColor"
+                strokeWidth="1.85"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              <path
+                d="M26 70 C84 57, 168 53, 234 61"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+              />
+            </svg>
+          </div>
+
+          <div className="about-bio__content">
+            <p className="about-bio__eyebrow">{personalStory.eyebrow}</p>
+            <h2 id="background-heading" className="about-bio__heading">
+              {personalStory.heading}
+            </h2>
+            <div className="about-bio__paragraphs">
               {personalStory.paragraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
+            <Link href={personalStory.ctaHref} className="about-bio__cta">
+              <span>{personalStory.ctaLabel}</span>
+              <span className="about-bio__cta-icon" aria-hidden="true">
+                <ChevronRight size={16} />
+              </span>
+            </Link>
           </div>
-        </div>
-      </section>
 
-      <section className="shell about-section about-interests" aria-labelledby="values-heading">
-        <div className="about-interests__heading">
-          <div>
-            <SectionLabel>Personal Values</SectionLabel>
-            <h2 id="values-heading">Nilai yang membentuk</h2>
+          <div className="about-bio__accent-col" aria-hidden="true">
+            <div className="about-bio__accent-frame">
+              <img
+                src="/images/studio-teknologi.jpg"
+                alt=""
+                referrerPolicy="no-referrer"
+              />
+            </div>
           </div>
-          <p>
-            Tiga nilai sederhana yang diwarisi dari keluarga dan ditempa selama menjalani kuliah
-            sambil bekerja penuh waktu.
-          </p>
-        </div>
-        <div className="interest-grid">
-          {personalStory.values.map((value) => (
-            <Reveal className="value-card" key={value.title}>
-              <h3>{value.title}</h3>
-              <p>{value.detail}</p>
-            </Reveal>
-          ))}
         </div>
       </section>
 
       <section id="pendidikan" className="shell about-section" aria-labelledby="education-journey-heading">
-        <div className="section-heading">
-          <div>
-            <SectionLabel>Education Journey</SectionLabel>
-            <h2 id="education-journey-heading">Perjalanan pendidikan</h2>
-          </div>
-          <p className="academia-lead">
-            Enam tonggak belajar dari masa SMK hingga rencana studi pascasarjana internasional—setiap
-            tahap bertumpu pada konsistensi dan kesempatan yang dimanfaatkan sungguh-sungguh.
-          </p>
-        </div>
+        <h2 id="education-journey-heading" className="about-education__heading">
+          Riwayat akademik
+        </h2>
 
         <div className="education-timeline">
-          {educationTimeline.map((item, index) => (
-            <Reveal className="education-timeline__row" delay={index * 0.05} key={`${item.period}-${item.institution}`}>
+          {educationTimeline.map((item) => (
+            <article
+              className="education-timeline__row education-timeline__row--clean"
+              key={`${item.period}-${item.institution}`}
+            >
               <div className="education-timeline__period">
                 <span className="tabular-nums">{item.period}</span>
-                <small>{item.valueHighlighted}</small>
+                <small>{item.level}</small>
               </div>
               <div className="education-timeline__body">
-                <span className="education-timeline__track">{item.track}</span>
                 <h3>{item.institution}</h3>
                 <p>{item.summary}</p>
-                <p className="education-timeline__reflection">“{item.reflection}”</p>
-                <div className="education-timeline__footer">
-                  <span className="education-timeline__tags">{item.tags.join(' · ')}</span>
-                  <Link href={`/journal#${item.journalSlug}`} className="education-timeline__link">
-                    Baca refleksi <ArrowUpRight size={14} />
-                  </Link>
-                </div>
+                {item.href && item.linkLabel ? (
+                  <div className="education-timeline__footer">
+                    <Link href={item.href} className="education-timeline__link">
+                      {item.linkLabel} <ArrowUpRight size={14} />
+                    </Link>
+                  </div>
+                ) : null}
               </div>
-              <span className="education-timeline__icon" aria-hidden="true">
-                <GraduationCap size={20} strokeWidth={1.6} />
-              </span>
-            </Reveal>
+            </article>
           ))}
-        </div>
-
-        <div className="about-journey-cta">
-          <Link href="/journal#working-while-studying" className="text-link">
-            Baca cerita lengkap kuliah sambil bekerja di Jurnal <ArrowUpRight size={15} />
-          </Link>
         </div>
       </section>
 
-      <section className="shell about-section about-profile" aria-labelledby="bridge-heading">
-        <SectionLabel>Lintas Disiplin</SectionLabel>
-        <div className="about-profile__grid">
-          <h2 id="bridge-heading">Menjembatani komunikasi &amp; teknologi</h2>
+      <section id="karir" className="shell about-section experience-timeline-section" aria-labelledby="career-heading">
+        <ExperienceTimeline />
+      </section>
+
+      <section id="lintas-disiplin" className="shell about-section about-bridge-section" aria-labelledby="bridge-heading">
+        <div className="about-interests__heading">
           <div>
-            <p>
-              Kekuatan inti saya berada pada irisan bisnis, manusia, komunikasi, dan rekayasa
-              perangkat lunak—menerjemahkan tantangan nyata menjadi narasi yang jelas dan sistem
-              digital yang dapat dipercaya.
-            </p>
-            <div className="focus-list">
-              {focusAreas.map(({ category, title, description, icon: Icon, href }) => (
-                <Link href={href} className="focus-list__item" key={title}>
-                  <span className="focus-list__icon">
-                    <Icon size={22} strokeWidth={1.7} />
-                  </span>
-                  <span>
-                    <small>{category}</small>
-                    <strong>{title}</strong>
-                    <em>{description}</em>
-                  </span>
-                  <ArrowRight size={18} />
-                </Link>
-              ))}
-            </div>
+            <SectionLabel>Lintas Disiplin</SectionLabel>
+            <h2 id="bridge-heading">Menjembatani komunikasi &amp; teknologi</h2>
           </div>
+          <p>
+            Kekuatan inti saya berada pada irisan bisnis, manusia, komunikasi, dan rekayasa perangkat
+            lunak—menerjemahkan tantangan nyata menjadi narasi yang jelas dan sistem digital yang
+            dapat dipercaya.
+          </p>
         </div>
+        <AboutBridgeStage />
       </section>
     </main>
   );

@@ -12,6 +12,7 @@ export function SiteHeader() {
   const [isScrolled, setIsScrolled] = useState(false);
   const mobileMenuRef = useRef<HTMLDetailsElement>(null);
   const isHome = pathname === '/';
+  const isAbout = pathname === '/about';
 
   useEffect(() => {
     mobileMenuRef.current?.removeAttribute('open');
@@ -19,24 +20,23 @@ export function SiteHeader() {
 
   useEffect(() => {
     const updateHeader = () => {
-      const homeHero = isHome
-        ? document.querySelector<HTMLElement>('.home-hero')
-        : null;
+      const heroSelector = isHome ? '.home-hero' : isAbout ? '.about-hero-stage' : null;
+      const heroElement = heroSelector ? document.querySelector<HTMLElement>(heroSelector) : null;
       const headerHeight = document.querySelector<HTMLElement>('.site-header')?.offsetHeight ?? 0;
-      const hasLeftHomeHero =
-        !homeHero || homeHero.getBoundingClientRect().bottom <= headerHeight;
+      const hasLeftHero =
+        !heroElement || heroElement.getBoundingClientRect().bottom <= headerHeight;
 
-      setIsScrolled(window.scrollY > 24 && (!isHome || hasLeftHomeHero));
+      setIsScrolled(window.scrollY > 24 && (!heroSelector || hasLeftHero));
     };
 
     updateHeader();
     window.addEventListener('scroll', updateHeader, { passive: true });
     return () => window.removeEventListener('scroll', updateHeader);
-  }, [isHome]);
+  }, [isHome, isAbout]);
 
   return (
     <header
-      className={`site-header ${isScrolled ? 'site-header--scrolled' : ''} ${isHome ? 'site-header--home' : ''}`}
+      className={`site-header ${isScrolled ? 'site-header--scrolled' : ''} ${isHome ? 'site-header--home' : ''} ${isAbout ? 'site-header--about-glass' : ''}`}
     >
       <div className="shell site-header__inner">
         <Link href="/" className="brand">Budi Sugiarto</Link>
