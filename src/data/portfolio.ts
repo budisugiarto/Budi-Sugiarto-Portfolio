@@ -277,10 +277,13 @@ export const personalStory = {
   ctaHref: '/journal',
 };
 
+export type EducationLogoKey = 'ntu' | 'lpdp' | 'ugm' | 'ut' | 'smkn7';
+
 export const educationTimeline: Array<{
   period: string;
   level: string;
   institution: string;
+  logoKey: EducationLogoKey;
   summary: string;
   href?: string;
   linkLabel?: string;
@@ -289,6 +292,7 @@ export const educationTimeline: Array<{
     period: '2027',
     level: 'Pascasarjana · Incoming',
     institution: 'Master of Science in Blockchain · Nanyang Technological University (NTU), Singapore',
+    logoKey: 'ntu',
     summary:
       'Rencana studi pascasarjana terfokus pada arsitektur Distributed Ledger Technology (DLT), tata kelola data terpercaya, dan auditabilitas sistem enterprise (Intake 2 Agustus 2027).',
     href: '/contribution',
@@ -298,6 +302,7 @@ export const educationTimeline: Array<{
     period: '2026',
     level: 'Beasiswa Negara',
     institution: 'Awardee Beasiswa LPDP · Kementerian Keuangan RI',
+    logoKey: 'lpdp',
     summary:
       'Ditetapkan sebagai penerima beasiswa penuh pemerintah Indonesia untuk memperdalam kapabilitas teknologi terpercaya dan membawanya kembali bagi transformasi digital nasional.',
   },
@@ -305,6 +310,7 @@ export const educationTimeline: Array<{
     period: '2021–2026',
     level: 'Sarjana Terapan (B.ASc.)',
     institution: 'D4 Teknologi Rekayasa Perangkat Lunak · Universitas Gadjah Mada (UGM)',
+    logoKey: 'ugm',
     summary:
       'Menyelesaikan studi Computer Software Engineering di Sekolah Vokasi UGM sambil berkarya penuh waktu di Jakarta, termasuk merilis publikasi ilmiah sistem pameran virtual berbasis Unreal Engine (UGMVerse).',
     href: '/portfolio/ugmverse',
@@ -314,6 +320,7 @@ export const educationTimeline: Array<{
     period: '2021',
     level: 'Beasiswa Prestasi',
     institution: 'United Tractors Inspiring Youth Scholarship',
+    logoKey: 'ut',
     summary:
       'Meraih dukungan beasiswa kepemimpinan dan prestasi di ekosistem United Tractors yang membuka jalan menuju pendidikan tinggi rekayasa perangkat lunak.',
   },
@@ -321,6 +328,7 @@ export const educationTimeline: Array<{
     period: 'SMK',
     level: 'Pendidikan Vokasi',
     institution: 'SMK Negeri 7 Jakarta',
+    logoKey: 'smkn7',
     summary:
       'Pendidikan kejuruan awal yang mengasah minat pada rekayasa teknologi dan inovasi lingkungan hingga dipercaya menjadi perwakilan inovasi lingkungan DKI Jakarta.',
   },
@@ -592,21 +600,26 @@ export const projects: PortfolioProject[] = [
 ];
 
 export type ExperienceType = 'Penuh waktu' | 'Magang & Program';
+export type ExperienceLogoKey = 'gsi' | 'ut' | 'jpmorgan' | 'astra';
 
 export const experiences: Array<{
   period: string;
+  yearLabel: string;
   location: string;
   role: string;
   organization: string;
+  logoKey: ExperienceLogoKey;
   type: ExperienceType;
   summary: string;
   highlights: string[];
 }> = [
   {
     period: 'Jan 2023 – Sekarang',
+    yearLabel: '2023–Sekarang',
     location: 'Indonesia',
     role: 'IT Multimedia (Project Manager)',
     organization: 'PT Global Service Indonesia · Ekosistem United Tractors',
+    logoKey: 'gsi',
     type: 'Penuh waktu',
     summary:
       'Memimpin peremajaan website korporat United Tractors, pengembangan Executive Dashboard Direksi, Brand Identity Management, keterlibatan solusi UTGRID, serta koordinasi tata kelola pemegang saham.',
@@ -619,9 +632,11 @@ export const experiences: Array<{
   },
   {
     period: 'Jan 2019 – Des 2022',
+    yearLabel: '2019–2022',
     location: 'Jakarta, Indonesia',
     role: 'Associate of Social Responsibility & Communication',
     organization: 'PT Global Service Indonesia · Ekosistem United Tractors',
+    logoKey: 'gsi',
     type: 'Penuh waktu',
     summary:
       'Mengelola komunikasi korporat, program CSR dan pendidikan vokasi (Program SOBAT), acara korporat, serta penyusunan Annual Report dan Sustainability Report United Tractors.',
@@ -633,9 +648,11 @@ export const experiences: Array<{
   },
   {
     period: 'Sep 2018 – Des 2018',
+    yearLabel: '2018',
     location: 'Jakarta, Indonesia',
     role: 'Intern — Corporate Communication & Sustainability Division',
     organization: 'PT United Tractors Tbk',
+    logoKey: 'ut',
     type: 'Magang & Program',
     summary:
       'Langkah awal berkontribusi langsung pada inisiatif komunikasi korporat dan program keberlanjutan di kantor pusat PT United Tractors Tbk.',
@@ -645,9 +662,11 @@ export const experiences: Array<{
   },
   {
     period: 'Agu 2017 – Des 2017',
+    yearLabel: '2017',
     location: 'Indonesia · Regional ASEAN',
     role: 'Participant — AWARE2 (Work Readiness & Employment)',
     organization: 'JPMorganChase · Indonesia',
+    logoKey: 'jpmorgan',
     type: 'Magang & Program',
     summary:
       'Terpilih mengikuti program kesiapan kerja digital tingkat Asia Tenggara dengan kurikulum Work Ready Now! serta bootcamp TIK intensif di bidang branding daring, desain grafis, animasi, dan pemrograman.',
@@ -658,9 +677,11 @@ export const experiences: Array<{
   },
   {
     period: 'Agu 2016 – Des 2016',
+    yearLabel: '2016',
     location: 'Jakarta, Indonesia',
     role: 'Intern — Environment & Social Responsibility',
-    organization: 'PT Astra International Tbk · Jakarta',
+    organization: 'PT Astra International Tbk',
+    logoKey: 'astra',
     type: 'Magang & Program',
     summary:
       'Mengembangkan materi komunikasi berbasis panduan SATU Indonesia, mendukung kampanye nasional, serta memperbarui database flora-fauna langka bersama LIPI.',

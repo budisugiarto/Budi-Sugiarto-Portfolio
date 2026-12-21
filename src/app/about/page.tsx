@@ -1,10 +1,10 @@
 import Link from 'next/link';
-import { ArrowUpRight, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { AboutBridgeStage } from '@/components/about-bridge-stage';
 import { AboutHeroTimeline } from '@/components/about-hero-timeline';
-import { ExperienceTimeline } from '@/components/experience-timeline';
+import { AboutJourneySwitcher } from '@/components/about-journey-switcher';
 import { SectionLabel } from '@/components/section-label';
-import { educationTimeline, personalStory } from '@/data/portfolio';
+import { personalStory } from '@/data/portfolio';
 
 export default function About() {
   return (
@@ -86,39 +86,24 @@ export default function About() {
         </div>
       </section>
 
-      <section id="pendidikan" className="shell about-section" aria-labelledby="education-journey-heading">
-        <h2 id="education-journey-heading" className="about-education__heading">
-          Riwayat akademik
-        </h2>
+      <section
+        id="pendidikan"
+        className="about-education-band"
+        aria-labelledby="education-journey-heading"
+      >
+        <svg className="about-education__grain" aria-hidden="true">
+          <filter id="edu-frost-noise">
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.78"
+              numOctaves="3"
+              stitchTiles="stitch"
+            />
+          </filter>
+          <rect width="100%" height="100%" filter="url(#edu-frost-noise)" />
+        </svg>
 
-        <div className="education-timeline">
-          {educationTimeline.map((item) => (
-            <article
-              className="education-timeline__row education-timeline__row--clean"
-              key={`${item.period}-${item.institution}`}
-            >
-              <div className="education-timeline__period">
-                <span className="tabular-nums">{item.period}</span>
-                <small>{item.level}</small>
-              </div>
-              <div className="education-timeline__body">
-                <h3>{item.institution}</h3>
-                <p>{item.summary}</p>
-                {item.href && item.linkLabel ? (
-                  <div className="education-timeline__footer">
-                    <Link href={item.href} className="education-timeline__link">
-                      {item.linkLabel} <ArrowUpRight size={14} />
-                    </Link>
-                  </div>
-                ) : null}
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section id="karir" className="shell about-section experience-timeline-section" aria-labelledby="career-heading">
-        <ExperienceTimeline />
+        <AboutJourneySwitcher />
       </section>
 
       <section id="lintas-disiplin" className="shell about-section about-bridge-section" aria-labelledby="bridge-heading">
