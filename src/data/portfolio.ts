@@ -405,6 +405,9 @@ export type ProjectCategory =
 export type PortfolioProject = {
   slug: string;
   title: string;
+  cardTitle: string;
+  yearTag: string;
+  cardImage?: string;
   summary: string;
   category: ProjectCategory;
   format: string;
@@ -429,6 +432,9 @@ export const projects: PortfolioProject[] = [
   {
     slug: 'ugmverse',
     title: 'UGMVerse — VR Virtual Tour Exhibition',
+    cardTitle: 'UGMVerse VR Exhibition',
+    yearTag: '2026',
+    cardImage: '/images/studio-riset.jpg',
     summary:
       'Sistem tur pameran virtual imersif berbasis Virtual Reality menggunakan Unreal Engine 5.7 dan Oculus Quest 2 di Sekolah Vokasi Universitas Gadjah Mada.',
     category: 'Riset & VR',
@@ -473,6 +479,9 @@ export const projects: PortfolioProject[] = [
   {
     slug: 'website-revitalization',
     title: 'Website Revitalization & Executive Dashboard UT',
+    cardTitle: 'Website & Executive Dashboard',
+    yearTag: '2023–2026',
+    cardImage: '/images/studio-teknologi.jpg',
     summary:
       'Memimpin peremajaan website korporat United Tractors, pengembangan Executive Dashboard Direksi, serta ekosistem komunikasi digital internal.',
     category: 'Produk & IoT',
@@ -500,6 +509,9 @@ export const projects: PortfolioProject[] = [
   {
     slug: 'utgrid',
     title: 'UTGRID — Dashboard & Solusi IoT',
+    cardTitle: 'UTGRID IoT Platform',
+    yearTag: '2024–2026',
+    cardImage: '/images/studio-produk.jpg',
     summary:
       'Keterlibatan dalam pengembangan platform dashboard analitik dan solusi Internet of Things (IoT) untuk pemantauan data operasional yang terstruktur.',
     category: 'Produk & IoT',
@@ -525,6 +537,8 @@ export const projects: PortfolioProject[] = [
   {
     slug: 'money-tracker',
     title: 'Money Tracker — Konsep Keuangan Berbasis Blockchain',
+    cardTitle: 'Money Tracker DLT',
+    yearTag: '2025',
     summary:
       'Ide produk pengelolaan keuangan berbasis aplikasi yang memadukan keteraturan pencatatan finansial dengan pendekatan pencatatan blockchain.',
     category: 'Ide Blockchain',
@@ -550,6 +564,9 @@ export const projects: PortfolioProject[] = [
   {
     slug: 'digital-signage-management',
     title: 'Digital Signage Management & Komunikasi Internal',
+    cardTitle: 'Digital Signage Sync',
+    yearTag: '2023–2026',
+    cardImage: '/images/dark-wall.jpg',
     summary:
       'Pengelolaan sistem digital signage dan distribusi konten komunikasi visual internal yang tersinkronisasi di lingkungan perusahaan.',
     category: 'Produk & IoT',
@@ -575,6 +592,8 @@ export const projects: PortfolioProject[] = [
   {
     slug: 'komunikasi-korporat',
     title: 'Annual & Sustainability Report serta Koordinasi RUPS',
+    cardTitle: 'ESG Report & RUPS',
+    yearTag: '2019–2026',
     summary:
       'Penyusunan Annual Report dan Sustainability Report United Tractors (2019–2026) serta koordinasi acara RUPS / AGMS perusahaan terbuka.',
     category: 'Komunikasi Korporat',
